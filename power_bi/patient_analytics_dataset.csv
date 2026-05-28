@@ -1,0 +1,751 @@
+patient_id,encounter_id,admission_date,discharge_date,age,gender,diagnosis,treatment,hospital_region,length_of_stay,treatment_cost,satisfaction_score,readmitted_30_days,risk_band,comorbidity_score
+PT-1001,ENC-30001,2024-11-23,2024-11-26,29,Female,Type 2 Diabetes,Cardiac Rehabilitation,West,3,13936.01,4.2,True,High,5
+PT-1002,ENC-30002,2024-01-17,2024-01-19,33,Male,Pneumonia,Diabetes Coaching,South,2,11312.93,4.3,False,Low,1
+PT-1003,ENC-30003,2024-08-17,2024-08-28,45,Male,Pneumonia,Renal Monitoring,Northeast,11,7954.52,4.8,False,Medium,0
+PT-1004,ENC-30004,2024-02-17,2024-02-25,34,Female,Type 2 Diabetes,Diabetes Coaching,West,8,5710.93,3.8,False,Medium,2
+PT-1005,ENC-30005,2024-02-10,2024-02-20,46,Female,COPD,Respiratory Therapy,Midwest,10,15182.18,2.9,False,High,5
+PT-1006,ENC-30006,2024-02-10,2024-02-15,83,Male,Chronic Kidney Disease,Respiratory Therapy,South,5,15743.90,3.1,False,Low,0
+PT-1007,ENC-30007,2024-12-09,2024-12-15,72,Female,Hypertension,Medication Management,West,6,6967.49,4.3,False,High,5
+PT-1008,ENC-30008,2024-07-13,2024-07-19,87,Female,Hypertension,Diabetes Coaching,South,6,9050.25,4.4,True,High,5
+PT-1009,ENC-30009,2025-02-24,2025-02-26,79,Male,Chronic Kidney Disease,Respiratory Therapy,South,2,16098.65,4.0,True,Medium,2
+PT-1010,ENC-30010,2024-12-01,2024-12-10,53,Male,Chronic Kidney Disease,Cardiac Rehabilitation,West,9,8714.13,4.0,True,High,5
+PT-1011,ENC-30011,2024-10-25,2024-11-02,51,Female,Pneumonia,Diabetes Coaching,South,8,15398.64,4.6,False,Medium,1
+PT-1012,ENC-30012,2025-02-09,2025-02-17,66,Female,Chronic Kidney Disease,Renal Monitoring,Northeast,8,11485.48,3.3,False,Low,0
+PT-1013,ENC-30013,2024-12-15,2024-12-25,76,Male,Hypertension,Respiratory Therapy,South,10,11512.81,3.8,True,High,2
+PT-1014,ENC-30014,2024-09-16,2024-09-19,83,Female,Type 2 Diabetes,Diabetes Coaching,Midwest,3,5998.61,4.4,False,High,5
+PT-1015,ENC-30015,2024-09-07,2024-09-09,35,Female,Type 2 Diabetes,Cardiac Rehabilitation,West,2,15620.93,4.8,True,Medium,2
+PT-1016,ENC-30016,2025-02-21,2025-02-24,76,Male,Pneumonia,Cardiac Rehabilitation,South,3,16797.14,3.1,False,High,4
+PT-1017,ENC-30017,2024-10-03,2024-10-08,73,Female,Chronic Kidney Disease,Respiratory Therapy,Northeast,5,11439.03,3.1,False,Medium,2
+PT-1018,ENC-30018,2024-06-22,2024-06-24,65,Female,Pneumonia,Diabetes Coaching,Northeast,2,4645.51,4.1,True,High,4
+PT-1019,ENC-30019,2024-01-17,2024-01-24,32,Male,Pneumonia,Respiratory Therapy,South,7,7793.62,3.1,False,High,4
+PT-1020,ENC-30020,2025-02-05,2025-02-14,79,Male,Pneumonia,Medication Management,Northeast,9,11222.30,3.7,True,High,3
+PT-1021,ENC-30021,2024-12-10,2024-12-13,31,Male,Hypertension,Respiratory Therapy,South,3,5406.06,3.2,False,Medium,3
+PT-1022,ENC-30022,2024-08-04,2024-08-08,45,Female,Pneumonia,Medication Management,Northeast,4,15874.35,4.0,False,High,3
+PT-1023,ENC-30023,2024-02-17,2024-02-22,38,Male,Chronic Kidney Disease,Renal Monitoring,Northeast,5,9854.15,2.9,True,High,3
+PT-1024,ENC-30024,2024-07-18,2024-07-24,87,Male,Type 2 Diabetes,Renal Monitoring,South,6,14574.87,4.4,False,High,3
+PT-1025,ENC-30025,2024-04-07,2024-04-13,41,Male,COPD,Diabetes Coaching,South,6,8905.03,2.9,True,Low,0
+PT-1026,ENC-30026,2024-01-30,2024-02-09,33,Female,Congestive Heart Failure,Diabetes Coaching,Northeast,10,17320.74,3.6,True,Medium,1
+PT-1027,ENC-30027,2024-11-13,2024-11-16,54,Male,COPD,Diabetes Coaching,South,3,16632.01,3.2,False,High,5
+PT-1028,ENC-30028,2024-05-15,2024-05-23,36,Female,Hypertension,Respiratory Therapy,West,8,17754.65,4.8,False,High,5
+PT-1029,ENC-30029,2024-11-14,2024-11-25,34,Female,COPD,Cardiac Rehabilitation,South,11,7641.41,3.5,False,Medium,0
+PT-1030,ENC-30030,2024-07-08,2024-07-14,38,Female,COPD,Respiratory Therapy,Midwest,6,18066.37,4.2,False,High,3
+PT-1031,ENC-30031,2024-12-05,2024-12-08,88,Male,Type 2 Diabetes,Medication Management,South,3,14016.87,3.1,False,Low,1
+PT-1032,ENC-30032,2025-01-02,2025-01-09,41,Female,Hypertension,Respiratory Therapy,Northeast,7,8295.25,4.7,False,High,5
+PT-1033,ENC-30033,2024-11-20,2024-11-28,81,Female,Congestive Heart Failure,Medication Management,West,8,6899.15,4.9,False,High,2
+PT-1034,ENC-30034,2024-10-09,2024-10-17,63,Female,Congestive Heart Failure,Medication Management,Midwest,8,14517.87,3.1,False,Low,0
+PT-1035,ENC-30035,2024-10-25,2024-11-04,37,Female,Pneumonia,Medication Management,Midwest,10,17826.15,4.5,True,High,3
+PT-1036,ENC-30036,2024-04-17,2024-04-22,70,Female,Type 2 Diabetes,Diabetes Coaching,South,5,9926.73,4.1,False,Low,0
+PT-1037,ENC-30037,2024-03-24,2024-03-28,84,Female,Congestive Heart Failure,Cardiac Rehabilitation,Midwest,4,8677.72,4.8,False,High,3
+PT-1038,ENC-30038,2024-03-22,2024-03-25,52,Female,Chronic Kidney Disease,Cardiac Rehabilitation,South,3,16410.95,3.5,False,Low,0
+PT-1039,ENC-30039,2024-01-13,2024-01-18,53,Male,Type 2 Diabetes,Medication Management,Midwest,5,8196.10,4.1,False,Medium,2
+PT-1040,ENC-30040,2024-01-15,2024-01-18,84,Male,Pneumonia,Diabetes Coaching,Midwest,3,7530.34,3.0,False,Medium,2
+PT-1041,ENC-30041,2025-01-08,2025-01-15,55,Male,COPD,Medication Management,Northeast,7,12721.60,3.3,False,High,4
+PT-1042,ENC-30042,2024-09-23,2024-10-03,71,Male,Hypertension,Cardiac Rehabilitation,Midwest,10,6551.64,4.2,True,High,5
+PT-1043,ENC-30043,2024-12-05,2024-12-08,74,Female,COPD,Respiratory Therapy,South,3,8356.09,4.3,False,Medium,2
+PT-1044,ENC-30044,2024-08-03,2024-08-11,71,Male,Pneumonia,Diabetes Coaching,Midwest,8,10642.62,4.6,False,High,5
+PT-1045,ENC-30045,2024-04-17,2024-04-25,78,Male,COPD,Respiratory Therapy,South,8,11133.37,3.2,False,High,4
+PT-1046,ENC-30046,2024-12-03,2024-12-06,46,Male,Hypertension,Diabetes Coaching,South,3,15050.56,4.4,True,High,4
+PT-1047,ENC-30047,2025-02-16,2025-02-21,37,Male,Congestive Heart Failure,Cardiac Rehabilitation,West,5,12713.33,4.4,False,Low,0
+PT-1048,ENC-30048,2024-11-18,2024-11-29,40,Female,Hypertension,Renal Monitoring,Northeast,11,9158.19,4.2,False,High,5
+PT-1049,ENC-30049,2025-02-02,2025-02-10,42,Female,Hypertension,Diabetes Coaching,West,8,12700.72,4.7,False,Medium,1
+PT-1050,ENC-30050,2024-03-09,2024-03-18,70,Male,COPD,Diabetes Coaching,West,9,15631.40,3.7,True,High,4
+PT-1051,ENC-30051,2024-03-22,2024-03-31,56,Male,Pneumonia,Respiratory Therapy,West,9,12449.68,4.1,False,High,2
+PT-1052,ENC-30052,2024-02-09,2024-02-15,43,Male,Type 2 Diabetes,Respiratory Therapy,South,6,5735.86,3.1,False,Medium,2
+PT-1053,ENC-30053,2024-12-27,2025-01-01,32,Male,Chronic Kidney Disease,Respiratory Therapy,West,5,10054.53,3.2,False,High,3
+PT-1054,ENC-30054,2025-01-29,2025-02-09,88,Male,Congestive Heart Failure,Diabetes Coaching,West,11,5920.19,3.5,True,High,5
+PT-1055,ENC-30055,2024-10-02,2024-10-12,79,Male,Pneumonia,Renal Monitoring,West,10,11527.37,2.9,True,High,4
+PT-1056,ENC-30056,2025-01-05,2025-01-09,81,Female,Pneumonia,Diabetes Coaching,Northeast,4,16494.23,4.0,False,High,3
+PT-1057,ENC-30057,2024-11-25,2024-12-03,36,Male,Pneumonia,Medication Management,West,8,9572.00,3.8,True,High,3
+PT-1058,ENC-30058,2024-05-22,2024-05-30,44,Female,Chronic Kidney Disease,Medication Management,Northeast,8,5828.36,4.8,False,Low,0
+PT-1059,ENC-30059,2025-02-03,2025-02-05,76,Male,Pneumonia,Cardiac Rehabilitation,Northeast,2,12130.16,3.3,False,Low,0
+PT-1060,ENC-30060,2024-10-15,2024-10-20,57,Female,Type 2 Diabetes,Respiratory Therapy,South,5,12658.57,4.4,True,High,5
+PT-1061,ENC-30061,2024-06-08,2024-06-11,65,Female,Type 2 Diabetes,Diabetes Coaching,Northeast,3,16951.15,3.6,False,Low,0
+PT-1062,ENC-30062,2024-10-30,2024-11-04,34,Female,Type 2 Diabetes,Diabetes Coaching,Midwest,5,15228.69,4.0,False,High,5
+PT-1063,ENC-30063,2024-09-29,2024-10-07,70,Male,Congestive Heart Failure,Diabetes Coaching,Northeast,8,5292.07,3.7,False,High,2
+PT-1064,ENC-30064,2024-08-09,2024-08-16,68,Male,Hypertension,Cardiac Rehabilitation,West,7,14859.62,4.8,False,High,3
+PT-1065,ENC-30065,2024-08-26,2024-09-03,80,Male,COPD,Respiratory Therapy,West,8,8458.73,4.8,True,High,5
+PT-1066,ENC-30066,2024-05-04,2024-05-13,64,Male,Hypertension,Renal Monitoring,South,9,12082.57,3.5,True,High,4
+PT-1067,ENC-30067,2024-06-30,2024-07-06,49,Female,COPD,Respiratory Therapy,West,6,11666.13,3.2,False,Medium,2
+PT-1068,ENC-30068,2024-09-07,2024-09-17,76,Female,Hypertension,Renal Monitoring,Midwest,10,12275.17,4.5,False,Medium,1
+PT-1069,ENC-30069,2024-04-23,2024-05-01,72,Male,Type 2 Diabetes,Diabetes Coaching,Midwest,8,12647.23,3.5,False,Medium,1
+PT-1070,ENC-30070,2024-12-25,2025-01-03,45,Female,Type 2 Diabetes,Cardiac Rehabilitation,South,9,7979.15,3.1,True,High,2
+PT-1071,ENC-30071,2024-04-20,2024-04-29,45,Male,COPD,Diabetes Coaching,South,9,18694.94,4.5,False,High,5
+PT-1072,ENC-30072,2024-07-03,2024-07-07,47,Male,Hypertension,Diabetes Coaching,South,4,4779.01,2.9,False,Low,0
+PT-1073,ENC-30073,2024-11-22,2024-12-01,34,Female,COPD,Respiratory Therapy,Midwest,9,11350.38,3.2,False,Low,0
+PT-1074,ENC-30074,2024-09-01,2024-09-04,80,Female,Chronic Kidney Disease,Renal Monitoring,Midwest,3,12480.46,2.9,True,Low,0
+PT-1075,ENC-30075,2024-02-13,2024-02-18,35,Male,Chronic Kidney Disease,Diabetes Coaching,West,5,12810.49,4.4,False,High,4
+PT-1076,ENC-30076,2024-08-14,2024-08-20,83,Female,Chronic Kidney Disease,Respiratory Therapy,South,6,5459.13,4.8,False,High,4
+PT-1077,ENC-30077,2024-11-16,2024-11-21,44,Male,Congestive Heart Failure,Cardiac Rehabilitation,West,5,11907.09,3.1,True,High,5
+PT-1078,ENC-30078,2024-12-18,2024-12-29,58,Female,Congestive Heart Failure,Cardiac Rehabilitation,South,11,9684.97,4.6,False,High,2
+PT-1079,ENC-30079,2024-05-15,2024-05-26,70,Female,Chronic Kidney Disease,Medication Management,Northeast,11,14647.83,4.7,False,High,1
+PT-1080,ENC-30080,2024-01-31,2024-02-04,78,Male,COPD,Diabetes Coaching,West,4,10132.49,3.8,False,Medium,2
+PT-1081,ENC-30081,2024-05-19,2024-05-29,62,Male,Chronic Kidney Disease,Medication Management,Northeast,10,17696.15,4.3,False,High,3
+PT-1082,ENC-30082,2024-02-16,2024-02-21,71,Female,COPD,Medication Management,South,5,13543.03,3.4,False,High,4
+PT-1083,ENC-30083,2024-08-28,2024-09-07,69,Female,Type 2 Diabetes,Cardiac Rehabilitation,West,10,11528.04,4.5,False,High,3
+PT-1084,ENC-30084,2024-06-27,2024-07-05,49,Male,Hypertension,Medication Management,West,8,9605.33,4.3,False,High,2
+PT-1085,ENC-30085,2025-02-20,2025-03-02,30,Female,Congestive Heart Failure,Respiratory Therapy,West,10,7176.53,4.4,True,High,3
+PT-1086,ENC-30086,2024-07-30,2024-08-01,40,Female,Type 2 Diabetes,Diabetes Coaching,Midwest,2,12185.56,4.4,False,High,4
+PT-1087,ENC-30087,2024-10-08,2024-10-12,87,Female,Chronic Kidney Disease,Renal Monitoring,South,4,17394.80,4.1,True,Medium,2
+PT-1088,ENC-30088,2024-06-08,2024-06-18,28,Female,Chronic Kidney Disease,Medication Management,South,10,17043.12,3.0,True,High,4
+PT-1089,ENC-30089,2024-09-12,2024-09-18,60,Female,Type 2 Diabetes,Renal Monitoring,West,6,17971.33,3.3,False,High,5
+PT-1090,ENC-30090,2024-04-07,2024-04-18,60,Male,Pneumonia,Medication Management,Northeast,11,16584.08,3.7,True,High,5
+PT-1091,ENC-30091,2024-05-24,2024-05-30,81,Male,COPD,Renal Monitoring,West,6,10713.04,3.8,False,High,4
+PT-1092,ENC-30092,2024-08-21,2024-08-28,83,Female,Hypertension,Cardiac Rehabilitation,Midwest,7,8056.45,4.4,False,Medium,1
+PT-1093,ENC-30093,2025-01-16,2025-01-25,73,Male,Chronic Kidney Disease,Cardiac Rehabilitation,Northeast,9,5863.47,3.9,False,High,3
+PT-1094,ENC-30094,2024-08-13,2024-08-16,61,Male,Congestive Heart Failure,Cardiac Rehabilitation,Midwest,3,12825.03,3.1,False,Medium,3
+PT-1095,ENC-30095,2024-06-22,2024-07-03,72,Male,Hypertension,Medication Management,Midwest,11,17431.84,4.6,False,High,3
+PT-1096,ENC-30096,2024-11-16,2024-11-25,83,Female,Congestive Heart Failure,Diabetes Coaching,Northeast,9,13943.79,4.7,True,High,4
+PT-1097,ENC-30097,2024-08-10,2024-08-13,76,Female,Hypertension,Medication Management,Midwest,3,13358.42,4.7,False,High,5
+PT-1098,ENC-30098,2025-02-11,2025-02-13,46,Female,Type 2 Diabetes,Renal Monitoring,South,2,10903.86,4.0,True,Medium,2
+PT-1099,ENC-30099,2024-03-30,2024-04-02,67,Male,COPD,Cardiac Rehabilitation,West,3,11850.94,3.3,False,High,3
+PT-1100,ENC-30100,2024-05-10,2024-05-12,85,Male,Type 2 Diabetes,Diabetes Coaching,West,2,9687.53,3.5,True,Medium,3
+PT-1101,ENC-30101,2024-12-19,2024-12-25,57,Male,Pneumonia,Renal Monitoring,Midwest,6,6090.48,3.6,False,Medium,2
+PT-1102,ENC-30102,2024-12-24,2024-12-30,29,Female,Chronic Kidney Disease,Respiratory Therapy,West,6,16404.92,4.4,True,High,5
+PT-1103,ENC-30103,2025-03-02,2025-03-08,77,Female,COPD,Respiratory Therapy,Northeast,6,7225.80,3.3,False,Medium,1
+PT-1104,ENC-30104,2024-11-17,2024-11-19,47,Male,Congestive Heart Failure,Diabetes Coaching,West,2,5467.20,4.7,False,Medium,3
+PT-1105,ENC-30105,2024-03-30,2024-04-04,36,Male,Type 2 Diabetes,Diabetes Coaching,Midwest,5,8106.37,3.1,False,High,4
+PT-1106,ENC-30106,2025-01-17,2025-01-24,79,Male,Chronic Kidney Disease,Medication Management,Midwest,7,18024.40,4.6,False,Low,0
+PT-1107,ENC-30107,2024-02-16,2024-02-24,28,Male,COPD,Medication Management,Midwest,8,14270.47,4.2,False,Medium,2
+PT-1108,ENC-30108,2024-02-25,2024-03-01,58,Male,COPD,Diabetes Coaching,Midwest,5,12697.12,4.2,False,Low,0
+PT-1109,ENC-30109,2024-11-28,2024-12-06,35,Female,Congestive Heart Failure,Medication Management,West,8,11819.69,3.0,False,Medium,1
+PT-1110,ENC-30110,2024-08-20,2024-08-27,70,Male,Hypertension,Diabetes Coaching,Northeast,7,14974.86,3.1,True,High,5
+PT-1111,ENC-30111,2025-03-02,2025-03-11,67,Female,Type 2 Diabetes,Medication Management,Midwest,9,8314.87,3.7,False,High,3
+PT-1112,ENC-30112,2024-02-20,2024-02-27,62,Male,Type 2 Diabetes,Medication Management,Northeast,7,7461.40,3.1,True,High,5
+PT-1113,ENC-30113,2024-12-05,2024-12-10,69,Female,COPD,Medication Management,Northeast,5,8935.72,4.9,True,High,5
+PT-1114,ENC-30114,2025-02-28,2025-03-10,41,Female,Pneumonia,Cardiac Rehabilitation,Midwest,10,7606.74,4.7,True,High,4
+PT-1115,ENC-30115,2024-03-15,2024-03-19,62,Female,Pneumonia,Medication Management,Midwest,4,4510.61,2.8,False,Medium,2
+PT-1116,ENC-30116,2024-01-09,2024-01-13,44,Male,Pneumonia,Renal Monitoring,Northeast,4,14301.05,3.8,False,Low,0
+PT-1117,ENC-30117,2024-08-19,2024-08-29,42,Male,Congestive Heart Failure,Diabetes Coaching,West,10,14349.43,2.9,True,High,4
+PT-1118,ENC-30118,2024-08-06,2024-08-09,59,Female,Chronic Kidney Disease,Medication Management,Midwest,3,8300.72,3.1,False,High,5
+PT-1119,ENC-30119,2024-11-15,2024-11-26,63,Male,Type 2 Diabetes,Renal Monitoring,Northeast,11,13055.57,3.8,False,High,5
+PT-1120,ENC-30120,2025-02-10,2025-02-13,82,Female,Hypertension,Diabetes Coaching,West,3,6844.31,3.7,False,High,5
+PT-1121,ENC-30121,2024-06-22,2024-07-01,53,Female,Hypertension,Medication Management,West,9,9610.32,3.3,True,High,3
+PT-1122,ENC-30122,2024-02-04,2024-02-07,81,Female,Congestive Heart Failure,Renal Monitoring,Midwest,3,13967.63,4.5,True,Low,0
+PT-1123,ENC-30123,2024-12-09,2024-12-12,54,Male,Hypertension,Renal Monitoring,Midwest,3,13726.43,4.8,False,Medium,2
+PT-1124,ENC-30124,2024-02-23,2024-03-05,60,Male,Pneumonia,Renal Monitoring,Northeast,11,7311.77,4.6,False,Medium,1
+PT-1125,ENC-30125,2025-01-25,2025-01-31,64,Female,Chronic Kidney Disease,Diabetes Coaching,Midwest,6,15770.61,4.1,False,Medium,1
+PT-1126,ENC-30126,2024-01-15,2024-01-19,45,Male,Type 2 Diabetes,Respiratory Therapy,Northeast,4,6627.12,3.1,True,High,5
+PT-1127,ENC-30127,2024-03-13,2024-03-15,33,Male,COPD,Cardiac Rehabilitation,Midwest,2,9849.58,3.1,True,High,5
+PT-1128,ENC-30128,2025-02-01,2025-02-12,66,Male,Congestive Heart Failure,Cardiac Rehabilitation,West,11,14242.60,4.2,False,Medium,0
+PT-1129,ENC-30129,2024-12-04,2024-12-12,59,Male,Chronic Kidney Disease,Renal Monitoring,Northeast,8,15387.23,3.0,True,High,4
+PT-1130,ENC-30130,2024-05-25,2024-06-05,59,Female,Hypertension,Respiratory Therapy,South,11,11215.58,4.1,True,High,4
+PT-1131,ENC-30131,2024-06-03,2024-06-08,77,Female,Type 2 Diabetes,Respiratory Therapy,South,5,4505.13,4.4,False,Medium,1
+PT-1132,ENC-30132,2024-07-13,2024-07-23,73,Female,COPD,Diabetes Coaching,West,10,16564.32,3.0,False,Medium,1
+PT-1133,ENC-30133,2024-01-10,2024-01-19,86,Male,Type 2 Diabetes,Diabetes Coaching,Northeast,9,10860.15,4.1,False,Medium,0
+PT-1134,ENC-30134,2024-07-26,2024-07-28,48,Female,COPD,Renal Monitoring,South,2,16188.87,3.0,False,Low,1
+PT-1135,ENC-30135,2024-08-11,2024-08-22,53,Female,Congestive Heart Failure,Renal Monitoring,Northeast,11,15982.95,3.3,False,High,4
+PT-1136,ENC-30136,2024-09-18,2024-09-21,61,Female,Pneumonia,Respiratory Therapy,South,3,16951.84,4.2,True,High,4
+PT-1137,ENC-30137,2024-02-22,2024-02-26,44,Male,Pneumonia,Diabetes Coaching,West,4,14484.47,3.0,True,Low,1
+PT-1138,ENC-30138,2025-01-21,2025-02-01,76,Male,Chronic Kidney Disease,Diabetes Coaching,South,11,19256.83,3.5,False,High,4
+PT-1139,ENC-30139,2024-08-13,2024-08-16,58,Female,Hypertension,Respiratory Therapy,Midwest,3,11963.31,3.5,False,Medium,3
+PT-1140,ENC-30140,2024-08-24,2024-09-02,30,Male,Type 2 Diabetes,Respiratory Therapy,West,9,17113.80,4.6,True,Low,0
+PT-1141,ENC-30141,2024-10-24,2024-11-03,78,Male,Congestive Heart Failure,Renal Monitoring,South,10,13374.53,3.2,False,High,5
+PT-1142,ENC-30142,2024-02-01,2024-02-10,34,Male,Hypertension,Medication Management,West,9,7706.80,3.3,False,High,2
+PT-1143,ENC-30143,2024-09-25,2024-10-05,67,Female,Type 2 Diabetes,Respiratory Therapy,Midwest,10,10868.87,4.4,False,Medium,1
+PT-1144,ENC-30144,2024-02-03,2024-02-10,34,Female,Hypertension,Renal Monitoring,Midwest,7,14722.78,4.2,True,High,4
+PT-1145,ENC-30145,2024-02-11,2024-02-22,70,Female,Type 2 Diabetes,Respiratory Therapy,Midwest,11,15339.33,3.6,False,High,1
+PT-1146,ENC-30146,2024-10-13,2024-10-21,69,Female,Pneumonia,Diabetes Coaching,Midwest,8,14238.20,3.9,True,High,2
+PT-1147,ENC-30147,2024-06-07,2024-06-11,88,Male,Type 2 Diabetes,Renal Monitoring,Northeast,4,17759.68,3.1,False,Medium,1
+PT-1148,ENC-30148,2024-09-16,2024-09-26,81,Male,COPD,Medication Management,South,10,17518.94,4.1,False,High,5
+PT-1149,ENC-30149,2024-03-24,2024-03-28,81,Female,COPD,Cardiac Rehabilitation,West,4,4754.22,3.6,False,High,5
+PT-1150,ENC-30150,2024-11-08,2024-11-14,76,Male,Chronic Kidney Disease,Cardiac Rehabilitation,South,6,8848.76,4.5,False,High,5
+PT-1151,ENC-30151,2024-07-07,2024-07-18,56,Female,Type 2 Diabetes,Renal Monitoring,South,11,11533.79,3.1,False,High,3
+PT-1152,ENC-30152,2024-05-08,2024-05-10,69,Female,Type 2 Diabetes,Diabetes Coaching,Midwest,2,13355.05,3.9,False,Medium,3
+PT-1153,ENC-30153,2024-02-12,2024-02-16,45,Male,COPD,Cardiac Rehabilitation,Midwest,4,5407.30,4.7,False,High,3
+PT-1154,ENC-30154,2024-01-14,2024-01-22,31,Female,COPD,Respiratory Therapy,Midwest,8,18645.54,3.6,True,High,3
+PT-1155,ENC-30155,2024-02-20,2024-02-27,78,Female,Pneumonia,Medication Management,West,7,16164.76,4.3,False,Medium,1
+PT-1156,ENC-30156,2024-08-17,2024-08-28,28,Male,Congestive Heart Failure,Respiratory Therapy,Northeast,11,7873.47,4.8,False,Medium,0
+PT-1157,ENC-30157,2025-02-01,2025-02-07,43,Female,Congestive Heart Failure,Medication Management,Northeast,6,13329.74,4.1,False,Medium,2
+PT-1158,ENC-30158,2025-03-04,2025-03-13,66,Female,Congestive Heart Failure,Diabetes Coaching,Midwest,9,15132.20,3.4,False,High,4
+PT-1159,ENC-30159,2024-05-03,2024-05-14,54,Female,Hypertension,Medication Management,West,11,10744.21,4.8,False,Medium,1
+PT-1160,ENC-30160,2024-08-28,2024-08-30,68,Female,Type 2 Diabetes,Respiratory Therapy,Northeast,2,8536.48,2.9,False,Medium,3
+PT-1161,ENC-30161,2025-01-30,2025-02-10,75,Male,Pneumonia,Medication Management,West,11,10444.24,4.1,False,High,2
+PT-1162,ENC-30162,2024-11-19,2024-11-23,79,Female,Congestive Heart Failure,Renal Monitoring,Midwest,4,6901.64,4.5,True,Medium,1
+PT-1163,ENC-30163,2024-06-07,2024-06-17,53,Female,Chronic Kidney Disease,Respiratory Therapy,Midwest,10,14397.85,3.4,True,High,4
+PT-1164,ENC-30164,2024-05-19,2024-05-22,79,Female,Chronic Kidney Disease,Renal Monitoring,West,3,16087.07,3.6,False,Medium,2
+PT-1165,ENC-30165,2024-12-20,2024-12-29,51,Female,Type 2 Diabetes,Medication Management,Midwest,9,6433.41,4.1,False,High,4
+PT-1166,ENC-30166,2024-06-13,2024-06-16,33,Male,Hypertension,Respiratory Therapy,Midwest,3,12115.65,3.7,False,Medium,2
+PT-1167,ENC-30167,2024-08-16,2024-08-18,74,Female,COPD,Renal Monitoring,West,2,17008.37,4.8,False,Medium,2
+PT-1168,ENC-30168,2024-07-05,2024-07-15,79,Male,Hypertension,Cardiac Rehabilitation,Northeast,10,7541.80,4.1,False,High,5
+PT-1169,ENC-30169,2024-03-05,2024-03-08,43,Male,Type 2 Diabetes,Respiratory Therapy,Midwest,3,11634.53,4.1,True,High,5
+PT-1170,ENC-30170,2024-07-09,2024-07-18,76,Female,COPD,Cardiac Rehabilitation,Northeast,9,10773.26,4.2,False,Medium,0
+PT-1171,ENC-30171,2024-01-14,2024-01-18,59,Female,Chronic Kidney Disease,Diabetes Coaching,Midwest,4,14699.52,4.3,True,High,4
+PT-1172,ENC-30172,2024-12-21,2024-12-30,40,Female,Pneumonia,Medication Management,Midwest,9,17582.03,3.7,False,Low,0
+PT-1173,ENC-30173,2024-12-07,2024-12-14,73,Female,COPD,Diabetes Coaching,Midwest,7,8959.41,3.1,False,Low,0
+PT-1174,ENC-30174,2024-09-17,2024-09-22,35,Male,Pneumonia,Cardiac Rehabilitation,West,5,4757.46,4.0,False,Low,1
+PT-1175,ENC-30175,2025-02-15,2025-02-25,36,Male,Congestive Heart Failure,Medication Management,West,10,19194.49,4.3,True,High,4
+PT-1176,ENC-30176,2025-02-25,2025-03-08,32,Female,Type 2 Diabetes,Medication Management,South,11,15089.48,3.5,False,Medium,1
+PT-1177,ENC-30177,2024-08-09,2024-08-19,86,Female,Congestive Heart Failure,Diabetes Coaching,Midwest,10,7839.34,3.5,False,Medium,0
+PT-1178,ENC-30178,2024-09-22,2024-09-28,82,Male,Type 2 Diabetes,Cardiac Rehabilitation,Northeast,6,12131.44,3.1,False,Low,0
+PT-1179,ENC-30179,2024-09-14,2024-09-18,65,Female,Pneumonia,Cardiac Rehabilitation,Northeast,4,13960.61,4.1,False,High,4
+PT-1180,ENC-30180,2024-02-11,2024-02-13,88,Female,COPD,Respiratory Therapy,West,2,14110.64,3.7,False,High,5
+PT-1181,ENC-30181,2024-11-17,2024-11-27,46,Male,Type 2 Diabetes,Renal Monitoring,Northeast,10,16579.95,3.7,True,High,5
+PT-1182,ENC-30182,2024-12-18,2024-12-20,38,Male,Chronic Kidney Disease,Renal Monitoring,Midwest,2,8306.62,3.1,False,Medium,3
+PT-1183,ENC-30183,2024-07-23,2024-07-27,76,Male,COPD,Diabetes Coaching,South,4,7447.63,3.1,True,Medium,2
+PT-1184,ENC-30184,2024-03-13,2024-03-16,31,Male,Chronic Kidney Disease,Diabetes Coaching,Midwest,3,17012.53,4.7,False,Medium,2
+PT-1185,ENC-30185,2024-04-07,2024-04-11,59,Male,Chronic Kidney Disease,Renal Monitoring,West,4,10924.24,3.0,False,High,4
+PT-1186,ENC-30186,2024-05-03,2024-05-08,65,Male,Congestive Heart Failure,Medication Management,Midwest,5,12526.26,4.6,False,Medium,2
+PT-1187,ENC-30187,2024-10-01,2024-10-03,82,Male,Chronic Kidney Disease,Cardiac Rehabilitation,Northeast,2,13574.11,4.4,False,Low,0
+PT-1188,ENC-30188,2024-07-24,2024-07-26,64,Male,Pneumonia,Respiratory Therapy,Northeast,2,4680.03,3.9,False,High,4
+PT-1189,ENC-30189,2024-03-06,2024-03-09,53,Male,Type 2 Diabetes,Diabetes Coaching,Northeast,3,14187.53,3.2,False,Medium,2
+PT-1190,ENC-30190,2024-01-24,2024-01-26,36,Female,Type 2 Diabetes,Renal Monitoring,Midwest,2,5705.59,4.7,False,High,5
+PT-1191,ENC-30191,2024-11-09,2024-11-16,38,Male,COPD,Respiratory Therapy,Midwest,7,11779.48,3.9,False,High,3
+PT-1192,ENC-30192,2024-08-31,2024-09-02,51,Female,Hypertension,Medication Management,West,2,11618.35,4.5,False,Medium,2
+PT-1193,ENC-30193,2024-05-15,2024-05-26,64,Male,Hypertension,Medication Management,South,11,8158.96,4.1,False,High,1
+PT-1194,ENC-30194,2025-02-24,2025-03-01,30,Male,Hypertension,Medication Management,South,5,10398.12,3.7,True,High,4
+PT-1195,ENC-30195,2024-07-29,2024-08-08,77,Male,Chronic Kidney Disease,Medication Management,West,10,12654.09,4.0,False,High,4
+PT-1196,ENC-30196,2024-06-09,2024-06-13,57,Male,Type 2 Diabetes,Diabetes Coaching,West,4,14659.06,4.3,True,High,4
+PT-1197,ENC-30197,2024-04-08,2024-04-13,45,Female,Type 2 Diabetes,Cardiac Rehabilitation,West,5,17758.74,4.4,False,High,4
+PT-1198,ENC-30198,2024-06-11,2024-06-20,50,Male,Hypertension,Respiratory Therapy,Midwest,9,13159.28,3.9,True,High,4
+PT-1199,ENC-30199,2025-01-30,2025-02-03,46,Male,Type 2 Diabetes,Medication Management,South,4,10176.32,3.3,False,Low,0
+PT-1200,ENC-30200,2024-04-13,2024-04-23,45,Female,Hypertension,Respiratory Therapy,Northeast,10,13973.21,4.0,True,High,4
+PT-1201,ENC-30201,2024-12-08,2024-12-18,42,Female,Pneumonia,Medication Management,Northeast,10,10091.99,3.8,True,High,5
+PT-1202,ENC-30202,2024-10-08,2024-10-12,54,Male,Chronic Kidney Disease,Renal Monitoring,Northeast,4,14440.39,3.4,False,High,5
+PT-1203,ENC-30203,2025-01-28,2025-01-31,69,Female,Pneumonia,Diabetes Coaching,West,3,15484.53,2.9,False,High,4
+PT-1204,ENC-30204,2025-03-04,2025-03-08,87,Male,Chronic Kidney Disease,Renal Monitoring,Northeast,4,14346.44,4.6,False,Low,0
+PT-1205,ENC-30205,2024-01-05,2024-01-11,64,Male,Congestive Heart Failure,Respiratory Therapy,South,6,18091.75,3.9,True,High,4
+PT-1206,ENC-30206,2024-09-15,2024-09-24,45,Female,Congestive Heart Failure,Respiratory Therapy,Northeast,9,11601.24,3.3,True,Medium,1
+PT-1207,ENC-30207,2025-01-12,2025-01-19,78,Male,COPD,Cardiac Rehabilitation,Midwest,7,16523.59,4.7,True,High,2
+PT-1208,ENC-30208,2024-02-14,2024-02-22,70,Male,Pneumonia,Cardiac Rehabilitation,South,8,17847.23,2.8,False,Low,0
+PT-1209,ENC-30209,2024-08-16,2024-08-22,49,Female,COPD,Diabetes Coaching,Northeast,6,13530.09,4.3,True,Medium,2
+PT-1210,ENC-30210,2024-08-26,2024-09-01,38,Female,Hypertension,Diabetes Coaching,Midwest,6,16714.10,4.4,False,High,3
+PT-1211,ENC-30211,2024-07-07,2024-07-18,42,Male,Pneumonia,Renal Monitoring,West,11,16009.19,4.1,True,Medium,1
+PT-1212,ENC-30212,2025-01-22,2025-02-01,79,Male,Pneumonia,Cardiac Rehabilitation,Midwest,10,13703.08,4.5,False,High,5
+PT-1213,ENC-30213,2024-02-09,2024-02-20,35,Male,COPD,Diabetes Coaching,Northeast,11,13138.58,3.1,False,Medium,0
+PT-1214,ENC-30214,2024-12-14,2024-12-19,73,Female,Chronic Kidney Disease,Medication Management,West,5,10458.56,2.9,False,High,4
+PT-1215,ENC-30215,2024-08-21,2024-09-01,31,Female,Chronic Kidney Disease,Respiratory Therapy,Northeast,11,11224.90,4.5,False,High,4
+PT-1216,ENC-30216,2024-01-24,2024-02-01,50,Male,Congestive Heart Failure,Diabetes Coaching,Northeast,8,17830.33,2.9,False,High,5
+PT-1217,ENC-30217,2024-05-26,2024-06-03,39,Male,Hypertension,Renal Monitoring,West,8,17242.14,3.7,False,Medium,1
+PT-1218,ENC-30218,2024-02-11,2024-02-21,36,Female,Type 2 Diabetes,Medication Management,Northeast,10,12906.72,3.9,True,High,5
+PT-1219,ENC-30219,2025-01-22,2025-01-24,47,Male,Hypertension,Diabetes Coaching,Midwest,2,8838.16,3.3,False,Medium,3
+PT-1220,ENC-30220,2024-03-20,2024-03-26,40,Female,Congestive Heart Failure,Medication Management,South,6,10341.67,4.4,False,High,5
+PT-1221,ENC-30221,2024-04-15,2024-04-18,34,Female,Congestive Heart Failure,Renal Monitoring,West,3,13484.69,2.9,False,High,4
+PT-1222,ENC-30222,2024-08-12,2024-08-17,62,Male,Congestive Heart Failure,Cardiac Rehabilitation,Midwest,5,8333.98,4.5,False,Medium,1
+PT-1223,ENC-30223,2024-05-01,2024-05-07,84,Female,Hypertension,Diabetes Coaching,West,6,8726.81,2.9,False,Medium,1
+PT-1224,ENC-30224,2024-10-11,2024-10-20,31,Female,Hypertension,Renal Monitoring,Midwest,9,9694.79,3.7,False,High,2
+PT-1225,ENC-30225,2024-07-11,2024-07-15,76,Male,Chronic Kidney Disease,Cardiac Rehabilitation,Northeast,4,8250.02,4.3,False,High,4
+PT-1226,ENC-30226,2024-10-14,2024-10-22,54,Female,COPD,Cardiac Rehabilitation,West,8,8587.94,3.5,False,High,4
+PT-1227,ENC-30227,2024-07-08,2024-07-11,62,Female,Pneumonia,Medication Management,South,3,13081.94,4.1,True,High,5
+PT-1228,ENC-30228,2025-02-15,2025-02-26,74,Female,COPD,Cardiac Rehabilitation,South,11,17664.84,3.5,False,High,5
+PT-1229,ENC-30229,2024-04-07,2024-04-10,75,Male,Pneumonia,Diabetes Coaching,Midwest,3,9314.20,3.3,False,High,3
+PT-1230,ENC-30230,2024-07-13,2024-07-22,62,Female,Type 2 Diabetes,Respiratory Therapy,West,9,12334.30,3.8,True,High,5
+PT-1231,ENC-30231,2025-01-24,2025-01-31,86,Female,Type 2 Diabetes,Respiratory Therapy,Northeast,7,12530.34,3.3,False,Medium,1
+PT-1232,ENC-30232,2024-05-13,2024-05-23,87,Female,COPD,Renal Monitoring,West,10,8268.21,3.3,True,High,4
+PT-1233,ENC-30233,2024-10-08,2024-10-15,44,Female,Hypertension,Renal Monitoring,West,7,14845.70,3.5,False,High,3
+PT-1234,ENC-30234,2024-04-04,2024-04-14,69,Female,COPD,Medication Management,Northeast,10,6610.89,4.5,False,Medium,0
+PT-1235,ENC-30235,2024-07-30,2024-08-03,81,Male,Pneumonia,Medication Management,Northeast,4,4284.32,3.9,False,High,5
+PT-1236,ENC-30236,2024-11-12,2024-11-23,86,Female,Hypertension,Renal Monitoring,Midwest,11,13078.09,3.7,True,High,3
+PT-1237,ENC-30237,2024-10-01,2024-10-07,29,Female,Hypertension,Renal Monitoring,South,6,17012.92,3.0,False,High,4
+PT-1238,ENC-30238,2024-05-03,2024-05-08,67,Male,Type 2 Diabetes,Respiratory Therapy,West,5,9797.79,3.6,True,High,4
+PT-1239,ENC-30239,2024-10-16,2024-10-21,72,Female,Type 2 Diabetes,Medication Management,West,5,16071.78,4.4,False,Medium,1
+PT-1240,ENC-30240,2024-07-13,2024-07-21,63,Male,Congestive Heart Failure,Medication Management,Northeast,8,6244.53,4.6,False,High,3
+PT-1241,ENC-30241,2024-09-27,2024-09-29,42,Male,Hypertension,Diabetes Coaching,Northeast,2,4313.24,3.0,False,Low,1
+PT-1242,ENC-30242,2024-04-01,2024-04-08,29,Female,COPD,Cardiac Rehabilitation,Midwest,7,14572.88,3.6,False,Medium,1
+PT-1243,ENC-30243,2024-03-24,2024-04-04,43,Female,Chronic Kidney Disease,Diabetes Coaching,Midwest,11,16116.29,3.1,True,High,4
+PT-1244,ENC-30244,2024-01-28,2024-01-31,55,Male,Congestive Heart Failure,Respiratory Therapy,Northeast,3,12268.57,4.1,False,Low,1
+PT-1245,ENC-30245,2024-11-20,2024-11-26,78,Male,Chronic Kidney Disease,Cardiac Rehabilitation,Northeast,6,17439.54,3.7,False,High,3
+PT-1246,ENC-30246,2025-01-30,2025-02-10,46,Female,Hypertension,Medication Management,West,11,7937.41,4.3,True,Medium,1
+PT-1247,ENC-30247,2024-06-11,2024-06-18,34,Female,Congestive Heart Failure,Respiratory Therapy,South,7,15234.31,3.0,False,Low,0
+PT-1248,ENC-30248,2024-08-08,2024-08-17,63,Male,COPD,Renal Monitoring,West,9,6578.82,4.0,True,High,4
+PT-1249,ENC-30249,2024-01-07,2024-01-13,54,Female,Congestive Heart Failure,Diabetes Coaching,West,6,17943.15,4.0,False,High,3
+PT-1250,ENC-30250,2024-03-27,2024-03-31,45,Male,Type 2 Diabetes,Renal Monitoring,West,4,6434.02,3.4,True,Medium,2
+PT-1251,ENC-30251,2025-02-04,2025-02-07,51,Male,Pneumonia,Renal Monitoring,Northeast,3,6579.46,3.0,False,Medium,2
+PT-1252,ENC-30252,2024-07-21,2024-07-28,81,Female,Chronic Kidney Disease,Respiratory Therapy,Midwest,7,10736.38,4.5,False,High,4
+PT-1253,ENC-30253,2024-06-13,2024-06-24,88,Male,Pneumonia,Renal Monitoring,West,11,18958.21,4.8,True,High,5
+PT-1254,ENC-30254,2024-10-21,2024-10-26,48,Female,Type 2 Diabetes,Renal Monitoring,Northeast,5,17076.11,3.2,False,High,3
+PT-1255,ENC-30255,2025-01-07,2025-01-16,88,Male,Pneumonia,Renal Monitoring,West,9,16665.43,2.9,False,High,5
+PT-1256,ENC-30256,2024-03-12,2024-03-18,43,Male,Hypertension,Cardiac Rehabilitation,West,6,15371.44,3.0,False,Medium,2
+PT-1257,ENC-30257,2024-09-30,2024-10-10,87,Female,Chronic Kidney Disease,Diabetes Coaching,Northeast,10,18770.62,4.3,True,High,5
+PT-1258,ENC-30258,2025-01-28,2025-02-02,70,Male,Type 2 Diabetes,Cardiac Rehabilitation,Midwest,5,5002.44,4.9,False,High,5
+PT-1259,ENC-30259,2025-02-11,2025-02-19,34,Female,Congestive Heart Failure,Respiratory Therapy,West,8,15277.20,4.0,False,Low,0
+PT-1260,ENC-30260,2024-07-10,2024-07-18,57,Male,COPD,Diabetes Coaching,West,8,18688.76,3.8,True,High,5
+PT-1261,ENC-30261,2024-02-13,2024-02-16,81,Male,Pneumonia,Respiratory Therapy,Midwest,3,10112.52,3.2,True,High,5
+PT-1262,ENC-30262,2024-08-31,2024-09-03,56,Female,Hypertension,Renal Monitoring,Northeast,3,8003.59,4.5,True,High,5
+PT-1263,ENC-30263,2024-06-24,2024-06-27,71,Male,Hypertension,Cardiac Rehabilitation,West,3,11425.98,3.5,False,Low,1
+PT-1264,ENC-30264,2024-04-28,2024-05-06,68,Male,Pneumonia,Renal Monitoring,West,8,15148.48,4.7,False,Medium,1
+PT-1265,ENC-30265,2024-07-18,2024-07-20,73,Female,Pneumonia,Respiratory Therapy,South,2,14678.73,2.9,False,Low,1
+PT-1266,ENC-30266,2024-07-06,2024-07-13,40,Male,Congestive Heart Failure,Respiratory Therapy,West,7,11536.98,4.8,False,High,3
+PT-1267,ENC-30267,2024-11-08,2024-11-16,65,Male,Type 2 Diabetes,Respiratory Therapy,Northeast,8,13516.13,4.5,False,Low,0
+PT-1268,ENC-30268,2024-12-10,2024-12-14,48,Male,Pneumonia,Respiratory Therapy,West,4,9236.96,3.1,True,Low,0
+PT-1269,ENC-30269,2024-11-01,2024-11-05,64,Female,Chronic Kidney Disease,Cardiac Rehabilitation,South,4,11468.36,4.7,False,High,3
+PT-1270,ENC-30270,2024-09-07,2024-09-13,36,Male,Type 2 Diabetes,Renal Monitoring,South,6,16411.10,4.8,False,Medium,1
+PT-1271,ENC-30271,2024-04-09,2024-04-17,63,Male,Hypertension,Renal Monitoring,West,8,11807.47,4.3,False,High,4
+PT-1272,ENC-30272,2024-03-26,2024-03-29,64,Male,Pneumonia,Respiratory Therapy,West,3,6977.87,3.4,True,Low,0
+PT-1273,ENC-30273,2024-10-08,2024-10-18,35,Female,Congestive Heart Failure,Respiratory Therapy,West,10,16796.65,3.6,False,High,4
+PT-1274,ENC-30274,2024-10-06,2024-10-11,55,Male,Hypertension,Cardiac Rehabilitation,Northeast,5,17990.65,3.7,False,Low,0
+PT-1275,ENC-30275,2024-08-12,2024-08-15,77,Male,Pneumonia,Diabetes Coaching,South,3,15630.26,4.1,False,Low,1
+PT-1276,ENC-30276,2024-11-11,2024-11-15,78,Female,Pneumonia,Medication Management,Midwest,4,11399.02,4.1,False,Medium,1
+PT-1277,ENC-30277,2024-12-26,2025-01-01,46,Male,Type 2 Diabetes,Diabetes Coaching,Northeast,6,13878.47,3.0,False,High,4
+PT-1278,ENC-30278,2024-05-21,2024-05-25,72,Male,Pneumonia,Cardiac Rehabilitation,West,4,15427.35,4.4,False,Low,1
+PT-1279,ENC-30279,2024-03-13,2024-03-24,68,Female,Hypertension,Renal Monitoring,West,11,6867.02,4.5,False,High,2
+PT-1280,ENC-30280,2024-09-20,2024-09-26,72,Female,Chronic Kidney Disease,Renal Monitoring,West,6,4673.63,4.4,False,Medium,2
+PT-1281,ENC-30281,2024-11-21,2024-11-28,82,Male,COPD,Renal Monitoring,Midwest,7,10723.15,3.2,False,Low,0
+PT-1282,ENC-30282,2025-02-28,2025-03-06,49,Female,COPD,Cardiac Rehabilitation,Northeast,6,11240.60,3.5,False,High,4
+PT-1283,ENC-30283,2024-02-20,2024-02-29,29,Female,Pneumonia,Renal Monitoring,Midwest,9,18849.00,3.7,False,Low,0
+PT-1284,ENC-30284,2024-03-22,2024-03-28,33,Female,Type 2 Diabetes,Respiratory Therapy,West,6,13677.32,4.2,True,High,5
+PT-1285,ENC-30285,2024-11-16,2024-11-22,74,Male,Pneumonia,Renal Monitoring,Northeast,6,14210.29,2.8,False,High,5
+PT-1286,ENC-30286,2024-03-08,2024-03-19,42,Male,Hypertension,Renal Monitoring,South,11,15300.12,4.5,True,High,4
+PT-1287,ENC-30287,2024-09-01,2024-09-04,42,Male,Congestive Heart Failure,Medication Management,South,3,8918.84,3.4,True,Medium,3
+PT-1288,ENC-30288,2024-11-24,2024-11-28,32,Female,COPD,Medication Management,South,4,6391.99,3.5,False,High,4
+PT-1289,ENC-30289,2024-07-29,2024-08-09,71,Male,Pneumonia,Medication Management,Midwest,11,7744.18,3.1,False,High,3
+PT-1290,ENC-30290,2024-08-07,2024-08-14,78,Male,Pneumonia,Respiratory Therapy,Northeast,7,8255.07,4.1,False,Medium,1
+PT-1291,ENC-30291,2024-12-03,2024-12-09,41,Female,COPD,Diabetes Coaching,West,6,9967.81,4.2,True,High,4
+PT-1292,ENC-30292,2024-07-16,2024-07-19,43,Male,Hypertension,Diabetes Coaching,Midwest,3,16006.65,2.8,True,Medium,3
+PT-1293,ENC-30293,2024-03-08,2024-03-16,83,Female,Chronic Kidney Disease,Respiratory Therapy,Northeast,8,7469.68,3.8,False,High,4
+PT-1294,ENC-30294,2024-10-27,2024-10-30,28,Male,Pneumonia,Medication Management,West,3,16822.05,3.6,False,Medium,2
+PT-1295,ENC-30295,2024-08-04,2024-08-12,33,Female,COPD,Diabetes Coaching,South,8,8893.56,3.5,False,High,5
+PT-1296,ENC-30296,2024-10-01,2024-10-08,53,Female,Hypertension,Medication Management,Northeast,7,10829.81,4.8,True,High,4
+PT-1297,ENC-30297,2024-05-05,2024-05-08,87,Female,Congestive Heart Failure,Renal Monitoring,Northeast,3,4668.39,4.2,False,High,3
+PT-1298,ENC-30298,2024-01-07,2024-01-11,72,Male,Pneumonia,Renal Monitoring,South,4,11272.87,4.4,False,Low,0
+PT-1299,ENC-30299,2024-07-09,2024-07-13,75,Male,Hypertension,Medication Management,Northeast,4,4559.25,4.5,False,Medium,2
+PT-1300,ENC-30300,2024-05-14,2024-05-25,68,Female,Chronic Kidney Disease,Renal Monitoring,Midwest,11,6593.97,4.6,False,Medium,0
+PT-1301,ENC-30301,2024-03-21,2024-03-27,77,Female,COPD,Medication Management,South,6,11560.02,2.9,False,Low,0
+PT-1302,ENC-30302,2024-01-24,2024-02-02,51,Male,Pneumonia,Cardiac Rehabilitation,South,9,17021.80,4.0,False,High,3
+PT-1303,ENC-30303,2024-06-13,2024-06-18,54,Female,Type 2 Diabetes,Respiratory Therapy,South,5,12172.89,3.1,False,High,5
+PT-1304,ENC-30304,2024-04-24,2024-05-04,30,Female,Congestive Heart Failure,Renal Monitoring,West,10,16119.97,3.5,False,High,3
+PT-1305,ENC-30305,2024-01-05,2024-01-12,40,Male,COPD,Respiratory Therapy,South,7,8179.14,3.6,False,Medium,2
+PT-1306,ENC-30306,2025-01-10,2025-01-20,76,Female,Pneumonia,Medication Management,Midwest,10,5925.18,3.9,False,Medium,1
+PT-1307,ENC-30307,2024-01-01,2024-01-09,82,Male,Hypertension,Respiratory Therapy,Northeast,8,12325.48,3.3,True,High,5
+PT-1308,ENC-30308,2024-03-13,2024-03-19,33,Female,Pneumonia,Diabetes Coaching,Northeast,6,16819.86,3.8,False,Low,0
+PT-1309,ENC-30309,2024-09-15,2024-09-19,68,Female,Congestive Heart Failure,Diabetes Coaching,Midwest,4,10075.77,4.8,False,High,3
+PT-1310,ENC-30310,2024-05-13,2024-05-20,87,Female,Hypertension,Respiratory Therapy,South,7,8578.60,3.0,True,High,3
+PT-1311,ENC-30311,2025-02-03,2025-02-14,34,Male,Congestive Heart Failure,Cardiac Rehabilitation,South,11,10110.85,3.1,False,Medium,1
+PT-1312,ENC-30312,2024-08-19,2024-08-25,57,Female,Congestive Heart Failure,Medication Management,South,6,13970.35,4.5,True,Medium,2
+PT-1313,ENC-30313,2025-03-03,2025-03-10,37,Male,Hypertension,Cardiac Rehabilitation,Midwest,7,10268.92,2.9,False,Low,0
+PT-1314,ENC-30314,2025-02-23,2025-02-27,29,Female,Chronic Kidney Disease,Diabetes Coaching,Northeast,4,7558.00,3.8,False,Medium,3
+PT-1315,ENC-30315,2024-01-07,2024-01-09,81,Female,Pneumonia,Cardiac Rehabilitation,Midwest,2,8742.46,4.1,False,Low,1
+PT-1316,ENC-30316,2025-02-20,2025-02-23,29,Male,Pneumonia,Renal Monitoring,Northeast,3,5170.91,4.6,False,Low,0
+PT-1317,ENC-30317,2024-01-22,2024-01-31,31,Male,COPD,Renal Monitoring,South,9,10731.98,2.9,False,Medium,1
+PT-1318,ENC-30318,2024-06-30,2024-07-05,86,Female,Type 2 Diabetes,Respiratory Therapy,Midwest,5,6421.39,4.1,False,Medium,1
+PT-1319,ENC-30319,2024-09-12,2024-09-20,84,Female,Chronic Kidney Disease,Medication Management,Northeast,8,10329.01,3.7,True,High,4
+PT-1320,ENC-30320,2024-07-14,2024-07-21,58,Female,Chronic Kidney Disease,Respiratory Therapy,Northeast,7,11712.55,3.6,False,High,4
+PT-1321,ENC-30321,2024-06-12,2024-06-23,42,Female,Type 2 Diabetes,Medication Management,South,11,12254.91,3.6,False,Medium,0
+PT-1322,ENC-30322,2024-02-21,2024-02-26,70,Female,Type 2 Diabetes,Diabetes Coaching,West,5,16874.73,2.9,False,Medium,1
+PT-1323,ENC-30323,2024-06-30,2024-07-04,39,Female,COPD,Respiratory Therapy,Midwest,4,13647.72,4.7,False,Low,1
+PT-1324,ENC-30324,2024-10-17,2024-10-28,37,Female,Pneumonia,Renal Monitoring,South,11,8227.57,2.9,False,High,4
+PT-1325,ENC-30325,2024-11-04,2024-11-09,29,Male,Chronic Kidney Disease,Medication Management,South,5,12752.23,4.5,True,High,4
+PT-1326,ENC-30326,2025-02-14,2025-02-21,31,Male,Pneumonia,Diabetes Coaching,Northeast,7,6806.48,3.0,False,Low,0
+PT-1327,ENC-30327,2024-07-10,2024-07-18,65,Male,Type 2 Diabetes,Respiratory Therapy,West,8,18391.71,4.3,False,Low,0
+PT-1328,ENC-30328,2024-11-28,2024-12-05,39,Female,COPD,Diabetes Coaching,West,7,7916.03,4.0,False,High,5
+PT-1329,ENC-30329,2024-06-06,2024-06-12,36,Female,Hypertension,Medication Management,South,6,17542.29,3.6,False,Medium,1
+PT-1330,ENC-30330,2024-11-04,2024-11-11,86,Female,Pneumonia,Diabetes Coaching,South,7,11628.12,3.5,True,High,4
+PT-1331,ENC-30331,2024-06-26,2024-07-03,38,Female,Congestive Heart Failure,Respiratory Therapy,Midwest,7,8486.89,3.3,False,High,5
+PT-1332,ENC-30332,2024-05-11,2024-05-14,74,Male,Congestive Heart Failure,Renal Monitoring,West,3,9627.28,3.1,False,Low,0
+PT-1333,ENC-30333,2024-07-12,2024-07-19,62,Female,Congestive Heart Failure,Renal Monitoring,South,7,12741.55,4.4,False,High,3
+PT-1334,ENC-30334,2024-08-19,2024-08-22,79,Female,Type 2 Diabetes,Medication Management,West,3,16862.60,3.0,False,Low,0
+PT-1335,ENC-30335,2024-03-23,2024-03-26,63,Male,Type 2 Diabetes,Diabetes Coaching,South,3,16067.88,4.3,False,Low,0
+PT-1336,ENC-30336,2024-11-06,2024-11-14,38,Male,Congestive Heart Failure,Respiratory Therapy,Midwest,8,7703.79,4.3,False,Low,0
+PT-1337,ENC-30337,2024-06-01,2024-06-06,34,Female,Chronic Kidney Disease,Diabetes Coaching,West,5,11076.90,2.9,False,Low,0
+PT-1338,ENC-30338,2024-02-14,2024-02-20,80,Male,Hypertension,Diabetes Coaching,Northeast,6,5959.02,3.2,False,High,5
+PT-1339,ENC-30339,2024-08-30,2024-09-02,47,Male,Chronic Kidney Disease,Renal Monitoring,South,3,7524.06,4.1,False,Medium,3
+PT-1340,ENC-30340,2024-07-08,2024-07-16,51,Male,Chronic Kidney Disease,Medication Management,Northeast,8,11444.79,3.3,False,Medium,1
+PT-1341,ENC-30341,2024-03-18,2024-03-21,33,Female,Type 2 Diabetes,Diabetes Coaching,West,3,14207.81,3.3,True,High,5
+PT-1342,ENC-30342,2025-02-23,2025-03-05,54,Male,Hypertension,Renal Monitoring,Northeast,10,8804.73,3.4,False,High,4
+PT-1343,ENC-30343,2024-09-14,2024-09-25,85,Female,COPD,Diabetes Coaching,South,11,18749.87,3.7,True,High,4
+PT-1344,ENC-30344,2025-02-17,2025-02-22,36,Female,Chronic Kidney Disease,Medication Management,Midwest,5,10321.35,4.9,False,Low,0
+PT-1345,ENC-30345,2024-06-12,2024-06-15,33,Female,COPD,Renal Monitoring,West,3,15570.09,3.9,False,Medium,3
+PT-1346,ENC-30346,2024-02-27,2024-03-06,37,Female,COPD,Diabetes Coaching,Northeast,8,18241.71,3.0,False,Medium,1
+PT-1347,ENC-30347,2025-02-06,2025-02-12,83,Male,Type 2 Diabetes,Renal Monitoring,Northeast,6,13545.11,4.0,True,High,4
+PT-1348,ENC-30348,2024-03-29,2024-04-04,53,Male,COPD,Diabetes Coaching,South,6,10103.39,3.6,False,Medium,1
+PT-1349,ENC-30349,2024-01-26,2024-02-04,86,Male,Type 2 Diabetes,Medication Management,Northeast,9,16153.67,3.5,False,High,2
+PT-1350,ENC-30350,2024-04-26,2024-04-30,47,Female,Chronic Kidney Disease,Respiratory Therapy,West,4,9828.11,4.2,True,High,5
+PT-1351,ENC-30351,2024-04-18,2024-04-26,75,Male,COPD,Respiratory Therapy,West,8,12127.67,3.1,False,High,3
+PT-1352,ENC-30352,2024-03-10,2024-03-20,84,Female,Congestive Heart Failure,Cardiac Rehabilitation,Northeast,10,16927.85,4.6,True,High,4
+PT-1353,ENC-30353,2024-08-21,2024-08-23,86,Female,Hypertension,Cardiac Rehabilitation,Northeast,2,14879.69,3.9,False,Medium,2
+PT-1354,ENC-30354,2024-05-03,2024-05-10,59,Male,Chronic Kidney Disease,Cardiac Rehabilitation,South,7,11334.32,4.0,False,High,4
+PT-1355,ENC-30355,2025-03-04,2025-03-10,75,Female,Congestive Heart Failure,Respiratory Therapy,South,6,5315.25,4.6,True,High,5
+PT-1356,ENC-30356,2024-11-27,2024-12-02,71,Female,Type 2 Diabetes,Renal Monitoring,West,5,16158.97,4.8,False,Medium,1
+PT-1357,ENC-30357,2024-03-08,2024-03-12,66,Male,Pneumonia,Respiratory Therapy,West,4,16984.87,4.3,False,Low,0
+PT-1358,ENC-30358,2024-07-11,2024-07-18,57,Female,Pneumonia,Renal Monitoring,Northeast,7,11960.68,4.1,False,Medium,2
+PT-1359,ENC-30359,2024-09-18,2024-09-25,63,Male,COPD,Diabetes Coaching,Midwest,7,14188.02,3.8,True,High,5
+PT-1360,ENC-30360,2024-11-23,2024-11-30,83,Female,Type 2 Diabetes,Respiratory Therapy,West,7,11915.19,3.3,True,High,2
+PT-1361,ENC-30361,2024-12-04,2024-12-11,71,Male,Hypertension,Medication Management,West,7,18445.58,3.3,False,Medium,1
+PT-1362,ENC-30362,2024-07-17,2024-07-19,65,Male,COPD,Cardiac Rehabilitation,Midwest,2,13381.82,4.2,True,High,5
+PT-1363,ENC-30363,2024-09-16,2024-09-22,82,Male,Hypertension,Diabetes Coaching,South,6,5967.40,3.1,False,Medium,1
+PT-1364,ENC-30364,2024-12-14,2024-12-21,69,Male,Pneumonia,Respiratory Therapy,Midwest,7,16731.48,3.7,False,Low,0
+PT-1365,ENC-30365,2024-05-13,2024-05-24,46,Female,Congestive Heart Failure,Renal Monitoring,West,11,14467.80,4.0,True,High,3
+PT-1366,ENC-30366,2024-04-09,2024-04-19,35,Female,Chronic Kidney Disease,Diabetes Coaching,South,10,6335.24,4.6,True,High,5
+PT-1367,ENC-30367,2024-06-24,2024-07-02,64,Male,Pneumonia,Respiratory Therapy,South,8,7572.85,3.0,False,High,3
+PT-1368,ENC-30368,2024-06-09,2024-06-11,28,Male,Type 2 Diabetes,Cardiac Rehabilitation,Northeast,2,5973.04,4.4,False,Medium,3
+PT-1369,ENC-30369,2024-03-07,2024-03-18,55,Female,Chronic Kidney Disease,Renal Monitoring,Midwest,11,12332.64,2.8,True,High,5
+PT-1370,ENC-30370,2024-01-08,2024-01-15,76,Male,Pneumonia,Medication Management,Midwest,7,13402.94,3.3,False,High,4
+PT-1371,ENC-30371,2024-03-07,2024-03-10,52,Male,COPD,Respiratory Therapy,West,3,15124.28,3.4,True,High,4
+PT-1372,ENC-30372,2025-01-07,2025-01-17,66,Male,Type 2 Diabetes,Renal Monitoring,Midwest,10,19138.42,3.5,False,High,4
+PT-1373,ENC-30373,2025-01-19,2025-01-24,38,Female,Congestive Heart Failure,Cardiac Rehabilitation,South,5,17794.36,3.2,True,High,3
+PT-1374,ENC-30374,2024-03-04,2024-03-11,73,Female,Congestive Heart Failure,Renal Monitoring,Northeast,7,8358.73,3.9,False,High,5
+PT-1375,ENC-30375,2024-12-04,2024-12-07,69,Male,Congestive Heart Failure,Medication Management,South,3,9091.45,3.9,False,Low,0
+PT-1376,ENC-30376,2024-04-15,2024-04-17,47,Female,Hypertension,Medication Management,West,2,7351.69,4.1,False,Medium,3
+PT-1377,ENC-30377,2025-03-01,2025-03-04,60,Female,COPD,Medication Management,Midwest,3,14592.74,3.8,True,High,5
+PT-1378,ENC-30378,2025-03-01,2025-03-11,40,Female,Hypertension,Renal Monitoring,West,10,6135.92,3.8,False,High,2
+PT-1379,ENC-30379,2024-06-18,2024-06-23,28,Female,Hypertension,Medication Management,Northeast,5,15759.16,4.2,False,Low,0
+PT-1380,ENC-30380,2025-02-03,2025-02-13,32,Male,Hypertension,Medication Management,Midwest,10,14362.98,3.8,False,High,5
+PT-1381,ENC-30381,2024-08-25,2024-08-27,34,Female,Congestive Heart Failure,Respiratory Therapy,Northeast,2,12884.02,3.7,False,Low,1
+PT-1382,ENC-30382,2025-01-23,2025-01-25,28,Male,Hypertension,Cardiac Rehabilitation,Northeast,2,15845.58,4.8,False,Low,1
+PT-1383,ENC-30383,2024-07-09,2024-07-16,39,Male,Chronic Kidney Disease,Renal Monitoring,West,7,8576.93,3.6,False,Low,0
+PT-1384,ENC-30384,2024-11-28,2024-12-02,35,Male,Hypertension,Medication Management,West,4,15643.16,3.0,False,Low,1
+PT-1385,ENC-30385,2024-04-02,2024-04-13,52,Female,COPD,Medication Management,West,11,17807.32,4.3,False,High,2
+PT-1386,ENC-30386,2024-09-06,2024-09-09,84,Female,Chronic Kidney Disease,Medication Management,Midwest,3,12827.64,2.8,True,High,3
+PT-1387,ENC-30387,2024-09-22,2024-10-02,72,Male,COPD,Medication Management,South,10,15482.47,3.8,False,High,5
+PT-1388,ENC-30388,2025-03-05,2025-03-15,85,Male,Congestive Heart Failure,Medication Management,South,10,7734.21,4.6,False,High,4
+PT-1389,ENC-30389,2024-02-08,2024-02-17,48,Male,Type 2 Diabetes,Respiratory Therapy,South,9,8388.81,4.2,True,Medium,1
+PT-1390,ENC-30390,2024-02-10,2024-02-19,56,Male,Chronic Kidney Disease,Medication Management,Northeast,9,11440.13,3.0,False,High,4
+PT-1391,ENC-30391,2024-02-22,2024-03-01,54,Male,COPD,Diabetes Coaching,South,8,6356.18,4.1,True,Low,0
+PT-1392,ENC-30392,2024-12-01,2024-12-10,88,Male,Type 2 Diabetes,Medication Management,Midwest,9,16842.72,3.5,False,High,2
+PT-1393,ENC-30393,2025-01-01,2025-01-10,35,Male,Hypertension,Cardiac Rehabilitation,Midwest,9,10189.89,4.1,True,Low,0
+PT-1394,ENC-30394,2024-12-25,2024-12-28,30,Male,Chronic Kidney Disease,Cardiac Rehabilitation,South,3,14018.15,3.7,False,Low,1
+PT-1395,ENC-30395,2024-04-06,2024-04-09,87,Male,Pneumonia,Renal Monitoring,Northeast,3,6511.87,3.5,False,High,3
+PT-1396,ENC-30396,2024-11-20,2024-12-01,35,Female,Chronic Kidney Disease,Diabetes Coaching,West,11,7671.05,3.8,False,High,3
+PT-1397,ENC-30397,2025-03-05,2025-03-16,58,Male,Pneumonia,Diabetes Coaching,West,11,16927.32,3.0,True,High,4
+PT-1398,ENC-30398,2024-08-02,2024-08-13,86,Female,Pneumonia,Respiratory Therapy,South,11,10502.88,3.4,True,High,5
+PT-1399,ENC-30399,2024-07-30,2024-08-10,72,Female,COPD,Respiratory Therapy,South,11,13290.16,3.5,False,High,5
+PT-1400,ENC-30400,2024-04-17,2024-04-28,73,Female,Hypertension,Respiratory Therapy,Midwest,11,7644.34,4.3,False,High,2
+PT-1401,ENC-30401,2024-12-29,2025-01-01,76,Male,COPD,Renal Monitoring,West,3,16740.36,4.3,False,Medium,2
+PT-1402,ENC-30402,2025-02-17,2025-02-19,61,Female,Congestive Heart Failure,Renal Monitoring,Midwest,2,12795.46,3.2,False,Low,0
+PT-1403,ENC-30403,2024-12-15,2024-12-21,37,Male,Hypertension,Respiratory Therapy,Northeast,6,11999.94,3.6,False,Low,0
+PT-1404,ENC-30404,2024-11-11,2024-11-21,83,Male,Hypertension,Diabetes Coaching,Northeast,10,12548.54,4.5,False,Medium,1
+PT-1405,ENC-30405,2024-07-14,2024-07-22,54,Male,Type 2 Diabetes,Diabetes Coaching,South,8,15233.91,3.2,True,High,5
+PT-1406,ENC-30406,2024-11-20,2024-11-27,76,Male,COPD,Diabetes Coaching,South,7,14738.84,3.2,True,High,4
+PT-1407,ENC-30407,2024-12-15,2024-12-18,39,Male,Hypertension,Diabetes Coaching,South,3,4472.63,3.4,True,Low,1
+PT-1408,ENC-30408,2024-03-23,2024-04-03,82,Male,Congestive Heart Failure,Respiratory Therapy,Northeast,11,18589.92,2.9,False,High,2
+PT-1409,ENC-30409,2025-01-31,2025-02-11,81,Male,Type 2 Diabetes,Renal Monitoring,South,11,13322.18,3.0,False,High,5
+PT-1410,ENC-30410,2024-04-04,2024-04-14,32,Female,Pneumonia,Renal Monitoring,Midwest,10,11086.47,3.5,False,High,4
+PT-1411,ENC-30411,2024-06-18,2024-06-25,46,Female,COPD,Diabetes Coaching,Northeast,7,12514.15,4.4,False,Medium,1
+PT-1412,ENC-30412,2024-12-08,2024-12-15,56,Male,Hypertension,Diabetes Coaching,West,7,8196.05,2.9,False,Medium,1
+PT-1413,ENC-30413,2025-02-11,2025-02-14,52,Male,COPD,Respiratory Therapy,West,3,10949.40,4.4,True,Medium,2
+PT-1414,ENC-30414,2024-01-23,2024-01-29,85,Female,Pneumonia,Respiratory Therapy,Northeast,6,17535.68,3.2,False,High,5
+PT-1415,ENC-30415,2024-04-17,2024-04-22,83,Male,Chronic Kidney Disease,Medication Management,Northeast,5,15670.98,4.6,True,High,5
+PT-1416,ENC-30416,2025-01-17,2025-01-21,29,Male,Hypertension,Respiratory Therapy,Northeast,4,5156.17,3.2,True,Medium,3
+PT-1417,ENC-30417,2024-10-21,2024-10-26,86,Male,Chronic Kidney Disease,Renal Monitoring,Northeast,5,9900.49,3.5,False,Medium,2
+PT-1418,ENC-30418,2024-09-30,2024-10-02,69,Female,COPD,Medication Management,Midwest,2,11644.27,4.3,False,High,5
+PT-1419,ENC-30419,2024-09-14,2024-09-17,46,Male,Type 2 Diabetes,Diabetes Coaching,Northeast,3,14327.73,3.7,True,High,5
+PT-1420,ENC-30420,2024-08-30,2024-09-03,62,Female,Pneumonia,Renal Monitoring,Midwest,4,15712.76,3.4,False,Low,1
+PT-1421,ENC-30421,2024-12-12,2024-12-19,88,Male,COPD,Diabetes Coaching,Northeast,7,5448.11,4.0,False,Low,0
+PT-1422,ENC-30422,2024-06-05,2024-06-10,75,Female,Hypertension,Respiratory Therapy,South,5,16716.54,4.6,True,High,5
+PT-1423,ENC-30423,2024-04-04,2024-04-09,67,Male,Pneumonia,Medication Management,Northeast,5,15275.38,4.6,True,Medium,2
+PT-1424,ENC-30424,2024-05-28,2024-05-31,44,Female,Pneumonia,Diabetes Coaching,Northeast,3,8419.57,3.1,False,Low,0
+PT-1425,ENC-30425,2024-05-25,2024-06-05,32,Female,Type 2 Diabetes,Renal Monitoring,Midwest,11,14222.26,3.4,False,Medium,1
+PT-1426,ENC-30426,2025-02-17,2025-02-24,55,Male,Congestive Heart Failure,Respiratory Therapy,Midwest,7,7892.75,4.4,False,Medium,1
+PT-1427,ENC-30427,2025-03-06,2025-03-13,36,Male,Hypertension,Respiratory Therapy,West,7,11174.74,3.6,False,High,5
+PT-1428,ENC-30428,2024-10-09,2024-10-12,39,Female,COPD,Medication Management,Midwest,3,15598.51,3.1,False,High,5
+PT-1429,ENC-30429,2025-01-10,2025-01-13,74,Female,Congestive Heart Failure,Diabetes Coaching,Northeast,3,14971.94,4.0,False,Low,0
+PT-1430,ENC-30430,2024-10-09,2024-10-15,62,Male,Chronic Kidney Disease,Cardiac Rehabilitation,South,6,7676.97,4.4,True,High,4
+PT-1431,ENC-30431,2024-08-25,2024-09-04,60,Female,Chronic Kidney Disease,Respiratory Therapy,South,10,14612.43,4.6,False,Medium,0
+PT-1432,ENC-30432,2024-08-16,2024-08-20,39,Female,COPD,Cardiac Rehabilitation,West,4,10735.65,3.6,False,High,4
+PT-1433,ENC-30433,2024-04-28,2024-05-01,44,Male,Pneumonia,Medication Management,West,3,10963.24,4.5,False,Medium,2
+PT-1434,ENC-30434,2024-08-20,2024-08-22,30,Male,Type 2 Diabetes,Medication Management,South,2,10770.67,4.5,False,High,5
+PT-1435,ENC-30435,2024-07-11,2024-07-19,51,Male,Hypertension,Medication Management,Midwest,8,10238.07,4.7,False,High,4
+PT-1436,ENC-30436,2025-02-22,2025-03-01,59,Female,COPD,Medication Management,Midwest,7,6769.97,3.1,False,High,3
+PT-1437,ENC-30437,2024-04-18,2024-04-22,39,Male,Type 2 Diabetes,Diabetes Coaching,Northeast,4,5769.29,3.3,False,Low,1
+PT-1438,ENC-30438,2024-09-03,2024-09-12,58,Female,COPD,Cardiac Rehabilitation,South,9,10948.23,3.3,False,Medium,1
+PT-1439,ENC-30439,2024-03-09,2024-03-19,30,Male,Pneumonia,Medication Management,Northeast,10,18145.28,3.9,True,High,4
+PT-1440,ENC-30440,2025-01-03,2025-01-09,88,Female,Pneumonia,Renal Monitoring,West,6,11051.22,3.8,False,Low,0
+PT-1441,ENC-30441,2024-11-03,2024-11-07,78,Male,Pneumonia,Diabetes Coaching,West,4,7757.48,4.3,False,High,4
+PT-1442,ENC-30442,2024-11-01,2024-11-12,32,Male,Chronic Kidney Disease,Renal Monitoring,South,11,6065.25,3.9,True,Medium,1
+PT-1443,ENC-30443,2024-11-06,2024-11-09,39,Female,COPD,Diabetes Coaching,Northeast,3,14580.61,3.9,True,Medium,3
+PT-1444,ENC-30444,2024-09-03,2024-09-07,85,Male,COPD,Medication Management,Midwest,4,14698.24,4.2,False,High,4
+PT-1445,ENC-30445,2024-01-23,2024-02-02,55,Female,Chronic Kidney Disease,Renal Monitoring,West,10,16542.85,4.7,False,Medium,1
+PT-1446,ENC-30446,2024-03-09,2024-03-15,58,Female,Congestive Heart Failure,Respiratory Therapy,Northeast,6,12034.74,3.3,False,Medium,1
+PT-1447,ENC-30447,2024-10-22,2024-11-01,35,Male,Congestive Heart Failure,Renal Monitoring,Northeast,10,14953.63,3.5,False,High,4
+PT-1448,ENC-30448,2024-03-20,2024-03-28,69,Male,Type 2 Diabetes,Respiratory Therapy,West,8,10880.44,3.6,False,High,4
+PT-1449,ENC-30449,2025-01-21,2025-01-26,54,Male,COPD,Renal Monitoring,Midwest,5,12003.68,3.8,True,High,4
+PT-1450,ENC-30450,2025-01-31,2025-02-08,75,Female,Hypertension,Medication Management,Northeast,8,11193.69,4.3,False,Medium,1
+PT-1451,ENC-30451,2024-04-19,2024-04-29,53,Female,COPD,Diabetes Coaching,Northeast,10,15212.34,3.1,False,High,2
+PT-1452,ENC-30452,2025-02-25,2025-03-01,58,Female,Chronic Kidney Disease,Medication Management,West,4,7176.08,3.0,True,High,4
+PT-1453,ENC-30453,2024-07-24,2024-08-04,69,Male,Type 2 Diabetes,Diabetes Coaching,West,11,16361.07,3.2,True,High,4
+PT-1454,ENC-30454,2024-01-06,2024-01-11,82,Female,COPD,Respiratory Therapy,South,5,15061.85,3.9,True,High,5
+PT-1455,ENC-30455,2024-12-11,2024-12-13,51,Male,Hypertension,Medication Management,Midwest,2,4861.06,3.4,False,Low,1
+PT-1456,ENC-30456,2024-12-08,2024-12-16,53,Male,Pneumonia,Diabetes Coaching,Midwest,8,14689.26,4.7,True,High,4
+PT-1457,ENC-30457,2024-06-26,2024-07-02,42,Male,Pneumonia,Renal Monitoring,Northeast,6,12458.73,3.3,False,High,4
+PT-1458,ENC-30458,2024-10-13,2024-10-16,60,Male,Type 2 Diabetes,Medication Management,West,3,16931.25,4.6,False,Medium,2
+PT-1459,ENC-30459,2024-07-12,2024-07-23,58,Male,Type 2 Diabetes,Renal Monitoring,Northeast,11,18032.72,4.6,False,Medium,1
+PT-1460,ENC-30460,2024-05-12,2024-05-15,52,Female,Pneumonia,Cardiac Rehabilitation,Midwest,3,9528.99,3.5,False,High,5
+PT-1461,ENC-30461,2024-05-07,2024-05-13,33,Male,Hypertension,Respiratory Therapy,South,6,17306.99,3.8,True,High,3
+PT-1462,ENC-30462,2024-10-20,2024-10-26,39,Male,Hypertension,Cardiac Rehabilitation,South,6,7355.46,4.3,False,High,5
+PT-1463,ENC-30463,2024-04-27,2024-05-02,81,Male,COPD,Respiratory Therapy,Northeast,5,5850.97,4.7,True,Medium,1
+PT-1464,ENC-30464,2025-01-26,2025-02-05,30,Male,Type 2 Diabetes,Diabetes Coaching,West,10,17814.45,4.7,True,High,3
+PT-1465,ENC-30465,2024-04-03,2024-04-13,45,Female,Pneumonia,Diabetes Coaching,Midwest,10,12750.00,3.7,True,High,3
+PT-1466,ENC-30466,2024-07-20,2024-07-24,57,Female,Hypertension,Diabetes Coaching,West,4,13533.26,2.8,False,Low,0
+PT-1467,ENC-30467,2024-10-24,2024-10-27,48,Male,COPD,Respiratory Therapy,Midwest,3,7494.75,3.4,True,Medium,2
+PT-1468,ENC-30468,2024-04-04,2024-04-13,55,Female,Chronic Kidney Disease,Respiratory Therapy,South,9,10808.06,3.7,False,Medium,1
+PT-1469,ENC-30469,2025-02-20,2025-02-23,74,Female,Pneumonia,Diabetes Coaching,West,3,9100.01,3.1,False,Medium,2
+PT-1470,ENC-30470,2025-02-16,2025-02-18,39,Male,Chronic Kidney Disease,Cardiac Rehabilitation,West,2,15231.70,3.9,False,Medium,3
+PT-1471,ENC-30471,2024-06-02,2024-06-08,63,Male,Congestive Heart Failure,Renal Monitoring,West,6,6861.45,3.3,True,High,4
+PT-1472,ENC-30472,2025-03-05,2025-03-08,56,Male,Type 2 Diabetes,Respiratory Therapy,Midwest,3,11540.76,4.8,True,High,5
+PT-1473,ENC-30473,2024-01-11,2024-01-19,35,Female,Hypertension,Diabetes Coaching,Midwest,8,12952.16,4.2,True,Medium,2
+PT-1474,ENC-30474,2024-06-30,2024-07-07,71,Female,Chronic Kidney Disease,Renal Monitoring,South,7,10062.57,3.4,False,High,4
+PT-1475,ENC-30475,2024-11-23,2024-11-30,54,Male,COPD,Diabetes Coaching,South,7,17216.19,3.0,True,High,5
+PT-1476,ENC-30476,2024-06-09,2024-06-16,69,Male,Hypertension,Respiratory Therapy,West,7,10258.19,4.7,False,High,2
+PT-1477,ENC-30477,2024-07-30,2024-08-03,39,Female,Pneumonia,Cardiac Rehabilitation,South,4,16949.95,4.3,False,Low,0
+PT-1478,ENC-30478,2024-03-26,2024-04-03,34,Female,Congestive Heart Failure,Renal Monitoring,Northeast,8,5478.56,3.6,False,Low,0
+PT-1479,ENC-30479,2024-05-14,2024-05-25,37,Female,Hypertension,Renal Monitoring,South,11,9204.59,3.4,False,Medium,0
+PT-1480,ENC-30480,2024-09-26,2024-09-30,29,Male,Hypertension,Respiratory Therapy,West,4,8582.74,3.8,False,Low,0
+PT-1481,ENC-30481,2024-03-10,2024-03-20,39,Male,COPD,Renal Monitoring,Midwest,10,14247.58,4.0,False,High,4
+PT-1482,ENC-30482,2024-09-03,2024-09-13,42,Female,Chronic Kidney Disease,Respiratory Therapy,South,10,9133.38,3.4,False,Medium,0
+PT-1483,ENC-30483,2024-06-25,2024-07-01,58,Male,Congestive Heart Failure,Renal Monitoring,Midwest,6,11128.11,2.8,False,High,4
+PT-1484,ENC-30484,2024-11-01,2024-11-06,78,Female,COPD,Respiratory Therapy,South,5,16397.40,3.7,False,Low,0
+PT-1485,ENC-30485,2025-01-01,2025-01-09,81,Male,Pneumonia,Respiratory Therapy,Midwest,8,13624.39,3.9,True,High,3
+PT-1486,ENC-30486,2024-11-28,2024-12-08,79,Male,Chronic Kidney Disease,Cardiac Rehabilitation,West,10,8080.74,3.4,False,High,2
+PT-1487,ENC-30487,2024-05-19,2024-05-30,59,Female,Type 2 Diabetes,Medication Management,Midwest,11,19028.14,2.8,True,Medium,1
+PT-1488,ENC-30488,2024-05-17,2024-05-21,73,Male,Hypertension,Medication Management,West,4,6209.30,3.8,True,High,3
+PT-1489,ENC-30489,2024-06-08,2024-06-17,51,Female,Hypertension,Medication Management,Midwest,9,16832.23,4.8,False,High,3
+PT-1490,ENC-30490,2025-02-01,2025-02-09,32,Female,Chronic Kidney Disease,Cardiac Rehabilitation,Northeast,8,16564.93,4.5,True,High,4
+PT-1491,ENC-30491,2025-01-28,2025-02-02,52,Female,Pneumonia,Medication Management,West,5,14400.39,3.0,True,High,3
+PT-1492,ENC-30492,2024-07-18,2024-07-24,87,Male,Pneumonia,Medication Management,Midwest,6,12114.29,3.1,False,Medium,2
+PT-1493,ENC-30493,2024-04-11,2024-04-18,84,Female,Hypertension,Cardiac Rehabilitation,South,7,8089.14,3.7,False,Low,0
+PT-1494,ENC-30494,2025-02-10,2025-02-16,65,Male,Chronic Kidney Disease,Cardiac Rehabilitation,South,6,5211.11,4.4,True,Low,0
+PT-1495,ENC-30495,2024-07-09,2024-07-12,43,Female,Chronic Kidney Disease,Medication Management,Northeast,3,8522.54,4.8,False,Low,1
+PT-1496,ENC-30496,2024-07-01,2024-07-05,72,Male,Congestive Heart Failure,Cardiac Rehabilitation,West,4,8467.66,4.0,False,High,4
+PT-1497,ENC-30497,2025-01-10,2025-01-15,29,Male,Chronic Kidney Disease,Respiratory Therapy,Midwest,5,7809.47,2.9,False,High,5
+PT-1498,ENC-30498,2024-10-04,2024-10-13,40,Female,Pneumonia,Diabetes Coaching,Northeast,9,15320.67,3.4,True,High,4
+PT-1499,ENC-30499,2024-09-28,2024-10-02,56,Male,Type 2 Diabetes,Diabetes Coaching,South,4,4169.79,4.1,False,Medium,2
+PT-1500,ENC-30500,2024-01-10,2024-01-21,82,Male,COPD,Cardiac Rehabilitation,South,11,6701.45,4.8,False,High,2
+PT-1501,ENC-30501,2024-09-25,2024-10-04,77,Female,Pneumonia,Diabetes Coaching,Northeast,9,10933.34,3.5,True,High,4
+PT-1502,ENC-30502,2024-01-23,2024-01-27,39,Male,Pneumonia,Medication Management,West,4,5503.05,4.0,False,Low,0
+PT-1503,ENC-30503,2024-09-26,2024-10-07,72,Female,Type 2 Diabetes,Medication Management,West,11,14080.97,2.9,True,High,4
+PT-1504,ENC-30504,2025-03-02,2025-03-05,57,Male,Congestive Heart Failure,Respiratory Therapy,Northeast,3,16680.12,3.7,False,High,5
+PT-1505,ENC-30505,2025-02-25,2025-03-08,45,Female,Congestive Heart Failure,Medication Management,Northeast,11,6899.92,3.3,False,High,4
+PT-1506,ENC-30506,2025-01-06,2025-01-11,62,Female,Pneumonia,Cardiac Rehabilitation,West,5,7783.18,4.1,False,High,3
+PT-1507,ENC-30507,2025-01-17,2025-01-20,77,Female,COPD,Respiratory Therapy,South,3,13474.69,3.7,False,High,5
+PT-1508,ENC-30508,2025-02-09,2025-02-13,63,Male,COPD,Respiratory Therapy,Midwest,4,11421.05,4.1,False,High,3
+PT-1509,ENC-30509,2024-10-08,2024-10-15,82,Female,Chronic Kidney Disease,Renal Monitoring,West,7,9278.93,3.3,False,High,2
+PT-1510,ENC-30510,2025-01-27,2025-02-06,87,Female,Type 2 Diabetes,Respiratory Therapy,Midwest,10,11686.00,3.6,False,High,5
+PT-1511,ENC-30511,2024-11-01,2024-11-03,61,Female,Type 2 Diabetes,Medication Management,Midwest,2,6697.66,4.6,False,Low,1
+PT-1512,ENC-30512,2024-10-10,2024-10-20,63,Male,COPD,Cardiac Rehabilitation,Midwest,10,11861.03,3.1,True,High,4
+PT-1513,ENC-30513,2024-10-25,2024-10-30,42,Female,Type 2 Diabetes,Medication Management,Midwest,5,12139.28,3.3,False,Medium,2
+PT-1514,ENC-30514,2025-02-09,2025-02-18,39,Female,Hypertension,Diabetes Coaching,West,9,6656.95,4.1,False,High,3
+PT-1515,ENC-30515,2024-02-10,2024-02-12,86,Female,Type 2 Diabetes,Renal Monitoring,Northeast,2,15482.50,4.6,False,Medium,2
+PT-1516,ENC-30516,2024-11-20,2024-11-28,31,Female,COPD,Medication Management,South,8,12802.82,3.5,False,Medium,2
+PT-1517,ENC-30517,2024-01-26,2024-02-03,56,Female,COPD,Diabetes Coaching,South,8,10994.33,4.5,True,High,4
+PT-1518,ENC-30518,2024-06-21,2024-06-24,58,Male,Hypertension,Medication Management,South,3,7490.79,3.6,False,High,4
+PT-1519,ENC-30519,2025-01-25,2025-01-29,58,Female,Pneumonia,Renal Monitoring,South,4,11930.10,4.0,False,High,4
+PT-1520,ENC-30520,2024-02-06,2024-02-12,77,Male,Type 2 Diabetes,Diabetes Coaching,South,6,13775.77,3.7,True,High,3
+PT-1521,ENC-30521,2024-06-13,2024-06-20,66,Male,Congestive Heart Failure,Respiratory Therapy,South,7,9636.14,4.5,True,High,5
+PT-1522,ENC-30522,2024-08-13,2024-08-15,87,Female,Pneumonia,Respiratory Therapy,South,2,13587.42,3.0,True,Low,1
+PT-1523,ENC-30523,2024-11-13,2024-11-17,83,Female,Congestive Heart Failure,Respiratory Therapy,Midwest,4,5673.38,3.7,False,Medium,2
+PT-1524,ENC-30524,2024-04-17,2024-04-27,41,Female,COPD,Diabetes Coaching,Northeast,10,13063.68,4.1,False,Medium,1
+PT-1525,ENC-30525,2024-07-11,2024-07-22,85,Male,COPD,Medication Management,Northeast,11,6657.50,3.2,True,High,5
+PT-1526,ENC-30526,2024-08-26,2024-08-28,32,Female,Hypertension,Respiratory Therapy,Northeast,2,16095.02,3.6,False,Medium,3
+PT-1527,ENC-30527,2024-05-29,2024-06-06,42,Female,COPD,Medication Management,South,8,11711.41,4.1,False,High,3
+PT-1528,ENC-30528,2024-04-11,2024-04-21,57,Male,Hypertension,Medication Management,West,10,18142.87,3.4,True,High,4
+PT-1529,ENC-30529,2025-01-16,2025-01-20,29,Male,Hypertension,Respiratory Therapy,Northeast,4,8271.64,4.9,False,Medium,2
+PT-1530,ENC-30530,2024-11-16,2024-11-22,84,Male,Congestive Heart Failure,Diabetes Coaching,South,6,7707.92,3.5,False,High,3
+PT-1531,ENC-30531,2024-02-14,2024-02-22,61,Male,COPD,Cardiac Rehabilitation,Midwest,8,12911.42,3.7,True,High,5
+PT-1532,ENC-30532,2024-08-17,2024-08-27,36,Female,Hypertension,Cardiac Rehabilitation,Midwest,10,14903.06,3.2,False,Medium,1
+PT-1533,ENC-30533,2024-12-18,2024-12-28,86,Female,Chronic Kidney Disease,Cardiac Rehabilitation,Northeast,10,13281.88,3.1,False,Medium,1
+PT-1534,ENC-30534,2024-04-04,2024-04-11,81,Male,Hypertension,Medication Management,Midwest,7,16849.79,3.7,False,Medium,1
+PT-1535,ENC-30535,2024-08-14,2024-08-20,37,Male,Congestive Heart Failure,Cardiac Rehabilitation,South,6,15009.29,4.1,False,Medium,1
+PT-1536,ENC-30536,2024-11-01,2024-11-06,42,Male,Congestive Heart Failure,Respiratory Therapy,Midwest,5,15005.64,3.1,True,High,5
+PT-1537,ENC-30537,2024-04-04,2024-04-12,59,Female,Pneumonia,Cardiac Rehabilitation,Midwest,8,5558.32,4.4,True,High,3
+PT-1538,ENC-30538,2024-07-30,2024-08-04,75,Male,Pneumonia,Cardiac Rehabilitation,Midwest,5,17008.60,4.9,True,High,5
+PT-1539,ENC-30539,2024-08-22,2024-08-27,55,Female,Congestive Heart Failure,Diabetes Coaching,Northeast,5,9573.09,3.5,False,High,3
+PT-1540,ENC-30540,2024-08-19,2024-08-28,80,Male,Pneumonia,Diabetes Coaching,Northeast,9,18740.10,2.9,False,Medium,0
+PT-1541,ENC-30541,2024-04-07,2024-04-13,56,Female,Type 2 Diabetes,Respiratory Therapy,South,6,10385.49,4.1,False,High,3
+PT-1542,ENC-30542,2024-08-25,2024-09-03,33,Female,COPD,Medication Management,West,9,13322.09,4.7,True,High,5
+PT-1543,ENC-30543,2024-07-30,2024-08-06,56,Male,Pneumonia,Renal Monitoring,Northeast,7,14571.83,3.2,False,Low,0
+PT-1544,ENC-30544,2024-05-08,2024-05-15,72,Male,Hypertension,Cardiac Rehabilitation,Midwest,7,6560.20,3.0,False,High,5
+PT-1545,ENC-30545,2024-02-13,2024-02-23,73,Female,Hypertension,Diabetes Coaching,South,10,7774.64,4.0,False,High,3
+PT-1546,ENC-30546,2024-06-20,2024-07-01,83,Male,Pneumonia,Cardiac Rehabilitation,Midwest,11,8272.59,4.3,False,High,5
+PT-1547,ENC-30547,2024-06-07,2024-06-16,46,Male,Pneumonia,Medication Management,Northeast,9,18421.90,2.8,False,High,5
+PT-1548,ENC-30548,2024-08-22,2024-08-31,82,Male,COPD,Medication Management,West,9,12071.15,3.3,False,High,3
+PT-1549,ENC-30549,2024-07-28,2024-08-06,33,Female,COPD,Medication Management,Northeast,9,12803.85,4.1,True,High,4
+PT-1550,ENC-30550,2024-04-04,2024-04-08,31,Male,Type 2 Diabetes,Medication Management,Midwest,4,4601.08,4.0,True,High,5
+PT-1551,ENC-30551,2024-02-14,2024-02-16,34,Female,Pneumonia,Cardiac Rehabilitation,West,2,11990.82,4.3,False,Medium,3
+PT-1552,ENC-30552,2025-01-18,2025-01-29,51,Male,Congestive Heart Failure,Respiratory Therapy,Northeast,11,18046.40,4.5,False,Medium,0
+PT-1553,ENC-30553,2024-05-29,2024-06-07,36,Female,Hypertension,Respiratory Therapy,Northeast,9,10987.11,3.2,False,Low,0
+PT-1554,ENC-30554,2024-02-25,2024-03-07,74,Male,COPD,Medication Management,West,11,15205.70,4.8,False,High,5
+PT-1555,ENC-30555,2024-11-07,2024-11-14,44,Male,COPD,Diabetes Coaching,West,7,6644.10,4.0,True,High,4
+PT-1556,ENC-30556,2025-02-17,2025-02-21,84,Female,Pneumonia,Respiratory Therapy,South,4,4181.50,2.9,False,High,4
+PT-1557,ENC-30557,2025-02-13,2025-02-24,54,Female,Congestive Heart Failure,Respiratory Therapy,Midwest,11,16802.19,3.2,False,High,3
+PT-1558,ENC-30558,2024-05-10,2024-05-13,47,Male,COPD,Diabetes Coaching,West,3,4003.39,4.2,False,Medium,2
+PT-1559,ENC-30559,2025-01-05,2025-01-16,67,Male,Pneumonia,Cardiac Rehabilitation,Northeast,11,10435.94,4.2,False,Medium,0
+PT-1560,ENC-30560,2024-11-26,2024-11-30,58,Male,Hypertension,Renal Monitoring,Northeast,4,11462.76,3.5,False,Low,1
+PT-1561,ENC-30561,2025-03-03,2025-03-13,47,Male,Hypertension,Respiratory Therapy,Midwest,10,5854.57,4.0,False,High,4
+PT-1562,ENC-30562,2024-02-03,2024-02-07,45,Male,Type 2 Diabetes,Renal Monitoring,South,4,15616.72,4.0,False,Low,0
+PT-1563,ENC-30563,2024-10-31,2024-11-03,83,Female,Hypertension,Respiratory Therapy,Midwest,3,7612.36,3.0,False,Medium,2
+PT-1564,ENC-30564,2024-08-19,2024-08-25,41,Female,Type 2 Diabetes,Cardiac Rehabilitation,West,6,15315.24,4.4,True,High,4
+PT-1565,ENC-30565,2024-09-16,2024-09-18,79,Male,COPD,Cardiac Rehabilitation,Midwest,2,16241.46,4.3,True,Medium,3
+PT-1566,ENC-30566,2024-03-14,2024-03-17,80,Female,Hypertension,Cardiac Rehabilitation,Northeast,3,4417.11,3.6,True,High,4
+PT-1567,ENC-30567,2024-06-08,2024-06-10,71,Male,Congestive Heart Failure,Respiratory Therapy,Northeast,2,4307.50,3.9,False,High,4
+PT-1568,ENC-30568,2024-10-22,2024-10-28,68,Male,Type 2 Diabetes,Cardiac Rehabilitation,Northeast,6,8402.43,3.5,False,Medium,1
+PT-1569,ENC-30569,2024-05-19,2024-05-23,38,Male,Congestive Heart Failure,Medication Management,Midwest,4,11770.91,3.0,False,Medium,2
+PT-1570,ENC-30570,2024-05-18,2024-05-22,88,Male,Type 2 Diabetes,Diabetes Coaching,West,4,5128.90,4.1,True,High,5
+PT-1571,ENC-30571,2024-01-26,2024-01-30,29,Female,Hypertension,Medication Management,West,4,4891.68,3.7,True,Medium,3
+PT-1572,ENC-30572,2024-11-11,2024-11-18,47,Female,Pneumonia,Diabetes Coaching,Northeast,7,17429.86,4.4,True,Medium,2
+PT-1573,ENC-30573,2025-02-20,2025-03-01,34,Male,Type 2 Diabetes,Renal Monitoring,Midwest,9,18245.30,3.1,False,High,3
+PT-1574,ENC-30574,2024-07-19,2024-07-23,72,Male,Type 2 Diabetes,Respiratory Therapy,West,4,4571.59,3.8,False,High,5
+PT-1575,ENC-30575,2024-08-24,2024-08-28,46,Female,COPD,Diabetes Coaching,Midwest,4,5559.88,4.5,True,Medium,2
+PT-1576,ENC-30576,2024-10-11,2024-10-14,78,Female,COPD,Renal Monitoring,West,3,9542.81,4.1,False,Medium,2
+PT-1577,ENC-30577,2024-07-15,2024-07-18,49,Male,Hypertension,Diabetes Coaching,South,3,17250.79,4.0,False,Low,1
+PT-1578,ENC-30578,2024-03-29,2024-04-01,75,Female,COPD,Renal Monitoring,West,3,12026.63,3.5,True,High,5
+PT-1579,ENC-30579,2024-03-31,2024-04-06,53,Male,COPD,Medication Management,West,6,12751.11,4.5,False,Low,0
+PT-1580,ENC-30580,2024-11-26,2024-11-28,33,Female,Pneumonia,Diabetes Coaching,South,2,12331.41,2.8,False,Low,1
+PT-1581,ENC-30581,2024-08-19,2024-08-29,46,Male,COPD,Diabetes Coaching,Midwest,10,8397.00,4.6,False,High,3
+PT-1582,ENC-30582,2024-08-10,2024-08-17,33,Male,Congestive Heart Failure,Diabetes Coaching,Northeast,7,10377.08,3.1,False,High,4
+PT-1583,ENC-30583,2024-07-08,2024-07-18,31,Female,Hypertension,Diabetes Coaching,South,10,10485.73,4.6,False,Medium,0
+PT-1584,ENC-30584,2024-08-09,2024-08-20,53,Female,Type 2 Diabetes,Renal Monitoring,West,11,11758.58,3.2,True,High,5
+PT-1585,ENC-30585,2024-03-12,2024-03-17,63,Female,Type 2 Diabetes,Renal Monitoring,Northeast,5,17965.40,4.2,True,High,3
+PT-1586,ENC-30586,2024-02-06,2024-02-08,37,Male,Chronic Kidney Disease,Renal Monitoring,West,2,5526.55,3.1,False,High,5
+PT-1587,ENC-30587,2025-02-07,2025-02-18,87,Male,COPD,Cardiac Rehabilitation,Midwest,11,11608.10,4.5,False,High,3
+PT-1588,ENC-30588,2024-04-25,2024-04-29,55,Male,Congestive Heart Failure,Diabetes Coaching,West,4,14100.42,4.3,False,High,4
+PT-1589,ENC-30589,2024-10-06,2024-10-17,51,Female,Congestive Heart Failure,Diabetes Coaching,South,11,10852.67,4.0,False,Medium,0
+PT-1590,ENC-30590,2025-01-08,2025-01-18,82,Male,Chronic Kidney Disease,Diabetes Coaching,Northeast,10,17702.85,3.0,True,High,2
+PT-1591,ENC-30591,2024-12-16,2024-12-26,79,Male,Type 2 Diabetes,Diabetes Coaching,West,10,10272.23,4.4,True,High,4
+PT-1592,ENC-30592,2024-09-19,2024-09-28,64,Female,Type 2 Diabetes,Renal Monitoring,Northeast,9,18657.54,3.4,True,High,5
+PT-1593,ENC-30593,2024-12-21,2025-01-01,75,Female,Hypertension,Diabetes Coaching,Midwest,11,14398.48,4.0,True,High,2
+PT-1594,ENC-30594,2025-02-18,2025-03-01,29,Male,Chronic Kidney Disease,Medication Management,South,11,6885.33,4.4,True,High,2
+PT-1595,ENC-30595,2024-11-11,2024-11-17,45,Male,Congestive Heart Failure,Medication Management,Midwest,6,17017.79,4.4,False,Medium,2
+PT-1596,ENC-30596,2025-02-17,2025-02-21,44,Female,Pneumonia,Renal Monitoring,South,4,11332.49,2.9,True,High,5
+PT-1597,ENC-30597,2024-10-31,2024-11-04,81,Female,Chronic Kidney Disease,Renal Monitoring,Midwest,4,10146.52,4.1,True,High,3
+PT-1598,ENC-30598,2024-01-28,2024-02-03,76,Female,Congestive Heart Failure,Cardiac Rehabilitation,West,6,11116.75,3.8,False,Low,0
+PT-1599,ENC-30599,2024-12-15,2024-12-23,58,Male,Pneumonia,Diabetes Coaching,West,8,5281.34,4.7,False,High,2
+PT-1600,ENC-30600,2024-12-13,2024-12-20,61,Male,Congestive Heart Failure,Medication Management,Midwest,7,13548.97,4.8,False,High,5
+PT-1601,ENC-30601,2024-06-20,2024-06-26,45,Female,Type 2 Diabetes,Diabetes Coaching,Midwest,6,15154.85,4.4,False,Low,0
+PT-1602,ENC-30602,2024-12-12,2024-12-16,48,Female,Congestive Heart Failure,Medication Management,West,4,4322.68,3.0,False,High,4
+PT-1603,ENC-30603,2024-06-28,2024-07-03,74,Female,Type 2 Diabetes,Cardiac Rehabilitation,Northeast,5,12823.80,2.9,True,Medium,2
+PT-1604,ENC-30604,2024-12-28,2024-12-31,33,Female,Pneumonia,Renal Monitoring,Northeast,3,16158.60,4.0,False,High,4
+PT-1605,ENC-30605,2024-12-22,2024-12-26,44,Male,Chronic Kidney Disease,Medication Management,Midwest,4,16708.66,3.4,False,Medium,2
+PT-1606,ENC-30606,2024-05-11,2024-05-15,77,Male,Type 2 Diabetes,Medication Management,South,4,8684.10,2.9,False,Low,0
+PT-1607,ENC-30607,2024-08-13,2024-08-16,59,Male,COPD,Renal Monitoring,South,3,10611.98,3.1,False,Low,1
+PT-1608,ENC-30608,2024-11-10,2024-11-13,86,Male,Hypertension,Respiratory Therapy,West,3,4911.71,4.0,True,High,3
+PT-1609,ENC-30609,2024-01-10,2024-01-19,37,Male,Hypertension,Medication Management,West,9,14398.64,3.4,False,High,5
+PT-1610,ENC-30610,2024-10-21,2024-10-23,60,Female,Chronic Kidney Disease,Renal Monitoring,South,2,15159.07,4.4,False,High,5
+PT-1611,ENC-30611,2024-01-02,2024-01-10,72,Male,Congestive Heart Failure,Diabetes Coaching,West,8,18605.78,3.5,False,High,3
+PT-1612,ENC-30612,2024-01-29,2024-02-01,51,Female,Type 2 Diabetes,Medication Management,South,3,14262.16,3.4,False,High,4
+PT-1613,ENC-30613,2024-10-10,2024-10-12,52,Male,Pneumonia,Respiratory Therapy,West,2,15871.87,4.1,False,High,5
+PT-1614,ENC-30614,2024-02-13,2024-02-22,75,Male,Pneumonia,Medication Management,West,9,15148.45,4.0,False,Medium,1
+PT-1615,ENC-30615,2024-02-02,2024-02-12,69,Female,Chronic Kidney Disease,Diabetes Coaching,Northeast,10,16640.18,4.8,False,High,2
+PT-1616,ENC-30616,2024-06-22,2024-06-24,49,Male,Congestive Heart Failure,Renal Monitoring,South,2,14656.61,4.2,True,High,5
+PT-1617,ENC-30617,2025-01-14,2025-01-25,42,Female,Congestive Heart Failure,Cardiac Rehabilitation,South,11,6099.26,4.7,False,Medium,0
+PT-1618,ENC-30618,2024-12-25,2024-12-29,28,Female,Hypertension,Medication Management,Northeast,4,15322.05,3.0,False,Low,1
+PT-1619,ENC-30619,2025-02-22,2025-02-25,35,Male,COPD,Diabetes Coaching,Midwest,3,14860.57,3.7,True,Medium,3
+PT-1620,ENC-30620,2024-03-02,2024-03-13,62,Female,Type 2 Diabetes,Cardiac Rehabilitation,Midwest,11,13905.96,3.5,False,Medium,1
+PT-1621,ENC-30621,2024-03-13,2024-03-21,38,Female,Type 2 Diabetes,Diabetes Coaching,Northeast,8,8433.57,4.0,True,High,5
+PT-1622,ENC-30622,2025-02-09,2025-02-20,52,Male,Congestive Heart Failure,Renal Monitoring,West,11,5938.25,4.7,True,Medium,1
+PT-1623,ENC-30623,2024-12-21,2024-12-30,72,Female,Pneumonia,Cardiac Rehabilitation,Northeast,9,12473.98,3.7,False,Medium,1
+PT-1624,ENC-30624,2024-11-01,2024-11-05,73,Female,COPD,Medication Management,South,4,14803.13,3.5,False,High,3
+PT-1625,ENC-30625,2024-04-08,2024-04-11,61,Male,COPD,Respiratory Therapy,South,3,17340.24,3.9,False,Low,0
+PT-1626,ENC-30626,2024-05-21,2024-05-23,40,Female,Pneumonia,Renal Monitoring,Midwest,2,5852.73,4.7,False,Low,0
+PT-1627,ENC-30627,2024-05-25,2024-05-30,55,Female,Type 2 Diabetes,Diabetes Coaching,South,5,14714.35,2.9,False,Medium,2
+PT-1628,ENC-30628,2024-03-21,2024-03-23,59,Male,Congestive Heart Failure,Medication Management,West,2,13491.08,4.0,False,High,4
+PT-1629,ENC-30629,2024-04-11,2024-04-18,42,Male,Type 2 Diabetes,Cardiac Rehabilitation,South,7,14913.37,4.6,True,Low,0
+PT-1630,ENC-30630,2024-02-07,2024-02-16,65,Male,Congestive Heart Failure,Renal Monitoring,Midwest,9,17979.26,3.8,True,High,3
+PT-1631,ENC-30631,2024-03-10,2024-03-19,74,Female,Hypertension,Respiratory Therapy,Midwest,9,8110.07,3.1,False,Medium,1
+PT-1632,ENC-30632,2024-03-10,2024-03-13,82,Female,Chronic Kidney Disease,Renal Monitoring,South,3,8592.63,4.7,True,High,3
+PT-1633,ENC-30633,2024-10-22,2024-11-01,82,Male,Congestive Heart Failure,Renal Monitoring,West,10,12253.30,4.9,False,Medium,1
+PT-1634,ENC-30634,2024-05-22,2024-05-24,74,Female,Hypertension,Cardiac Rehabilitation,Northeast,2,9585.78,3.3,True,Medium,3
+PT-1635,ENC-30635,2024-08-01,2024-08-03,30,Female,Hypertension,Diabetes Coaching,West,2,10903.26,3.8,True,Medium,3
+PT-1636,ENC-30636,2024-09-10,2024-09-15,33,Female,Congestive Heart Failure,Renal Monitoring,Northeast,5,6204.88,3.4,False,High,4
+PT-1637,ENC-30637,2024-09-02,2024-09-08,38,Female,Chronic Kidney Disease,Diabetes Coaching,West,6,4972.02,3.8,False,High,5
+PT-1638,ENC-30638,2024-04-04,2024-04-11,68,Male,Hypertension,Medication Management,Northeast,7,5841.50,4.7,False,High,3
+PT-1639,ENC-30639,2024-05-31,2024-06-08,76,Female,Hypertension,Diabetes Coaching,Midwest,8,15924.91,4.5,False,High,2
+PT-1640,ENC-30640,2025-01-11,2025-01-13,60,Male,Type 2 Diabetes,Medication Management,Midwest,2,8652.04,4.1,True,High,5
+PT-1641,ENC-30641,2024-03-30,2024-04-09,73,Male,COPD,Cardiac Rehabilitation,South,10,10155.04,3.9,False,Medium,0
+PT-1642,ENC-30642,2025-01-20,2025-01-25,48,Male,Type 2 Diabetes,Diabetes Coaching,West,5,8169.18,2.9,False,Medium,2
+PT-1643,ENC-30643,2024-09-05,2024-09-15,61,Male,Chronic Kidney Disease,Diabetes Coaching,Northeast,10,12846.83,3.4,False,Medium,0
+PT-1644,ENC-30644,2024-04-06,2024-04-15,33,Male,Chronic Kidney Disease,Cardiac Rehabilitation,Northeast,9,18370.13,3.0,False,Low,0
+PT-1645,ENC-30645,2024-12-22,2024-12-26,59,Female,Pneumonia,Diabetes Coaching,West,4,4468.59,3.7,False,Low,1
+PT-1646,ENC-30646,2024-06-26,2024-07-04,56,Female,Hypertension,Medication Management,Midwest,8,5976.11,4.6,True,High,5
+PT-1647,ENC-30647,2024-07-29,2024-08-09,49,Male,Hypertension,Respiratory Therapy,West,11,14895.63,3.9,False,High,5
+PT-1648,ENC-30648,2024-06-04,2024-06-15,36,Female,Pneumonia,Respiratory Therapy,South,11,10897.87,3.4,True,High,2
+PT-1649,ENC-30649,2024-06-29,2024-07-05,57,Female,COPD,Cardiac Rehabilitation,South,6,8519.35,4.8,False,Medium,1
+PT-1650,ENC-30650,2024-05-01,2024-05-04,30,Female,COPD,Cardiac Rehabilitation,Midwest,3,8947.54,3.2,False,Medium,2
+PT-1651,ENC-30651,2024-06-25,2024-06-29,51,Male,COPD,Cardiac Rehabilitation,South,4,5812.26,2.9,False,High,3
+PT-1652,ENC-30652,2024-08-22,2024-08-29,37,Male,Hypertension,Diabetes Coaching,Midwest,7,9385.42,4.3,False,Low,0
+PT-1653,ENC-30653,2025-01-21,2025-02-01,70,Female,COPD,Renal Monitoring,South,11,7367.49,3.8,False,High,1
+PT-1654,ENC-30654,2024-12-13,2024-12-23,35,Male,Congestive Heart Failure,Renal Monitoring,Northeast,10,8596.96,3.6,False,High,2
+PT-1655,ENC-30655,2024-11-07,2024-11-12,65,Female,Pneumonia,Respiratory Therapy,West,5,5536.82,4.6,True,High,4
+PT-1656,ENC-30656,2024-04-09,2024-04-18,48,Female,COPD,Diabetes Coaching,West,9,17714.88,3.6,False,High,4
+PT-1657,ENC-30657,2024-07-08,2024-07-16,51,Female,Type 2 Diabetes,Respiratory Therapy,South,8,18414.32,4.6,False,Low,0
+PT-1658,ENC-30658,2025-01-07,2025-01-16,75,Male,Chronic Kidney Disease,Respiratory Therapy,South,9,15260.81,4.7,True,High,3
+PT-1659,ENC-30659,2025-03-03,2025-03-14,66,Male,Pneumonia,Cardiac Rehabilitation,Northeast,11,19282.00,3.9,False,Medium,0
+PT-1660,ENC-30660,2024-10-29,2024-11-06,33,Female,Chronic Kidney Disease,Respiratory Therapy,South,8,12679.07,4.3,False,Low,0
+PT-1661,ENC-30661,2024-04-05,2024-04-13,46,Male,Chronic Kidney Disease,Medication Management,West,8,9227.10,4.0,False,High,4
+PT-1662,ENC-30662,2024-04-24,2024-04-26,78,Female,Pneumonia,Respiratory Therapy,Midwest,2,12391.55,4.1,False,Low,0
+PT-1663,ENC-30663,2024-08-01,2024-08-05,59,Female,Hypertension,Cardiac Rehabilitation,Midwest,4,14560.17,3.8,True,High,5
+PT-1664,ENC-30664,2024-10-24,2024-11-02,64,Female,Type 2 Diabetes,Renal Monitoring,Midwest,9,16488.62,3.6,False,High,3
+PT-1665,ENC-30665,2024-03-24,2024-04-04,31,Male,Type 2 Diabetes,Renal Monitoring,Midwest,11,7682.76,3.1,False,Medium,1
+PT-1666,ENC-30666,2024-08-02,2024-08-09,31,Female,Type 2 Diabetes,Diabetes Coaching,Northeast,7,5924.84,3.2,False,Medium,2
+PT-1667,ENC-30667,2024-11-02,2024-11-06,62,Male,Type 2 Diabetes,Respiratory Therapy,South,4,13652.36,3.6,False,Medium,2
+PT-1668,ENC-30668,2024-01-07,2024-01-11,61,Female,Type 2 Diabetes,Renal Monitoring,South,4,16684.34,3.1,False,Medium,2
+PT-1669,ENC-30669,2024-09-14,2024-09-19,81,Female,COPD,Diabetes Coaching,West,5,17353.93,4.6,False,Medium,1
+PT-1670,ENC-30670,2024-08-23,2024-08-26,35,Male,Congestive Heart Failure,Renal Monitoring,Midwest,3,13318.29,3.1,False,Low,1
+PT-1671,ENC-30671,2024-03-29,2024-04-04,29,Male,Congestive Heart Failure,Cardiac Rehabilitation,South,6,14081.72,4.2,True,High,5
+PT-1672,ENC-30672,2024-04-17,2024-04-21,33,Female,Hypertension,Medication Management,South,4,14695.82,4.4,True,Medium,3
+PT-1673,ENC-30673,2024-02-25,2024-02-27,78,Female,COPD,Diabetes Coaching,Midwest,2,5297.34,3.3,True,High,5
+PT-1674,ENC-30674,2024-12-07,2024-12-09,76,Male,Congestive Heart Failure,Diabetes Coaching,Northeast,2,15935.98,3.2,False,Low,0
+PT-1675,ENC-30675,2024-02-16,2024-02-20,82,Female,Type 2 Diabetes,Diabetes Coaching,Northeast,4,6343.58,3.9,True,High,5
+PT-1676,ENC-30676,2024-02-20,2024-03-02,76,Female,COPD,Cardiac Rehabilitation,Northeast,11,18953.99,3.2,False,Medium,0
+PT-1677,ENC-30677,2024-04-19,2024-04-29,82,Female,Chronic Kidney Disease,Respiratory Therapy,South,10,8117.71,4.2,False,High,5
+PT-1678,ENC-30678,2025-03-03,2025-03-10,52,Female,Pneumonia,Diabetes Coaching,West,7,6414.70,4.9,True,High,3
+PT-1679,ENC-30679,2024-02-26,2024-03-07,36,Female,Type 2 Diabetes,Respiratory Therapy,West,10,6152.28,3.5,False,High,3
+PT-1680,ENC-30680,2024-05-25,2024-06-03,66,Male,Type 2 Diabetes,Renal Monitoring,South,9,10899.04,4.9,True,High,5
+PT-1681,ENC-30681,2024-02-05,2024-02-14,88,Male,Type 2 Diabetes,Cardiac Rehabilitation,West,9,14528.56,4.2,True,High,5
+PT-1682,ENC-30682,2024-09-24,2024-09-27,35,Female,Chronic Kidney Disease,Renal Monitoring,Northeast,3,17214.96,4.4,False,Low,1
+PT-1683,ENC-30683,2024-07-05,2024-07-10,49,Male,COPD,Renal Monitoring,Midwest,5,15798.28,4.3,True,Low,1
+PT-1684,ENC-30684,2025-01-22,2025-01-30,50,Female,Hypertension,Diabetes Coaching,West,8,18550.32,3.9,False,High,3
+PT-1685,ENC-30685,2024-02-25,2024-02-28,44,Female,Chronic Kidney Disease,Cardiac Rehabilitation,Northeast,3,5750.67,3.0,False,Medium,3
+PT-1686,ENC-30686,2024-09-12,2024-09-14,39,Female,COPD,Respiratory Therapy,West,2,12138.75,3.0,True,Medium,3
+PT-1687,ENC-30687,2025-02-09,2025-02-18,40,Female,Hypertension,Renal Monitoring,Northeast,9,8918.65,3.5,False,High,2
+PT-1688,ENC-30688,2024-08-08,2024-08-11,52,Male,Type 2 Diabetes,Renal Monitoring,South,3,4409.34,3.2,False,Medium,3
+PT-1689,ENC-30689,2024-09-08,2024-09-16,36,Male,Hypertension,Renal Monitoring,West,8,6607.60,4.2,False,Medium,2
+PT-1690,ENC-30690,2024-10-14,2024-10-18,60,Male,Chronic Kidney Disease,Respiratory Therapy,Midwest,4,17363.84,4.1,False,Low,0
+PT-1691,ENC-30691,2024-06-13,2024-06-15,29,Female,Congestive Heart Failure,Cardiac Rehabilitation,Midwest,2,8424.72,4.4,False,High,4
+PT-1692,ENC-30692,2024-07-13,2024-07-16,55,Male,Type 2 Diabetes,Renal Monitoring,Northeast,3,12912.86,3.3,False,Medium,2
+PT-1693,ENC-30693,2024-12-18,2024-12-21,83,Male,Congestive Heart Failure,Respiratory Therapy,West,3,11242.47,2.9,True,Medium,2
+PT-1694,ENC-30694,2024-05-16,2024-05-18,72,Female,COPD,Medication Management,West,2,8817.23,3.6,False,Medium,3
+PT-1695,ENC-30695,2024-02-21,2024-02-26,49,Female,COPD,Respiratory Therapy,West,5,8473.48,4.8,True,High,3
+PT-1696,ENC-30696,2024-11-21,2024-11-24,81,Female,Pneumonia,Respiratory Therapy,Northeast,3,7963.56,4.0,True,High,4
+PT-1697,ENC-30697,2025-01-02,2025-01-13,34,Female,Type 2 Diabetes,Respiratory Therapy,Midwest,11,16736.13,3.8,True,High,4
+PT-1698,ENC-30698,2025-02-11,2025-02-14,69,Male,COPD,Respiratory Therapy,Midwest,3,11263.29,3.2,False,Medium,2
+PT-1699,ENC-30699,2024-11-15,2024-11-25,57,Female,COPD,Cardiac Rehabilitation,West,10,14138.68,3.9,False,High,5
+PT-1700,ENC-30700,2024-04-19,2024-04-28,45,Female,COPD,Diabetes Coaching,South,9,17692.97,4.8,False,High,5
+PT-1701,ENC-30701,2024-07-05,2024-07-14,37,Female,Pneumonia,Respiratory Therapy,South,9,10939.54,4.6,False,Medium,1
+PT-1702,ENC-30702,2024-07-30,2024-08-05,80,Female,Hypertension,Cardiac Rehabilitation,South,6,12816.76,3.7,False,Medium,2
+PT-1703,ENC-30703,2024-04-08,2024-04-10,43,Female,Chronic Kidney Disease,Renal Monitoring,South,2,9611.41,4.2,False,Medium,2
+PT-1704,ENC-30704,2024-03-22,2024-03-28,36,Male,Type 2 Diabetes,Respiratory Therapy,Northeast,6,7033.40,4.6,False,Low,0
+PT-1705,ENC-30705,2024-01-29,2024-02-01,48,Female,Type 2 Diabetes,Medication Management,West,3,9455.29,3.6,False,High,4
+PT-1706,ENC-30706,2025-03-05,2025-03-09,43,Male,COPD,Diabetes Coaching,West,4,11258.62,4.5,False,Low,0
+PT-1707,ENC-30707,2024-02-16,2024-02-21,66,Female,Type 2 Diabetes,Respiratory Therapy,West,5,14426.41,4.5,False,Low,0
+PT-1708,ENC-30708,2024-04-21,2024-04-25,34,Male,Pneumonia,Respiratory Therapy,Midwest,4,7618.56,4.0,False,Low,1
+PT-1709,ENC-30709,2024-12-24,2024-12-27,48,Female,Chronic Kidney Disease,Renal Monitoring,Midwest,3,17021.09,4.6,False,High,4
+PT-1710,ENC-30710,2024-08-31,2024-09-07,80,Female,Congestive Heart Failure,Diabetes Coaching,South,7,14936.52,4.5,True,High,2
+PT-1711,ENC-30711,2024-05-09,2024-05-19,52,Female,Hypertension,Respiratory Therapy,West,10,14919.38,3.9,False,High,2
+PT-1712,ENC-30712,2024-07-17,2024-07-19,86,Female,Type 2 Diabetes,Respiratory Therapy,South,2,14868.83,3.3,True,Medium,3
+PT-1713,ENC-30713,2024-08-12,2024-08-19,84,Male,Chronic Kidney Disease,Medication Management,West,7,5969.29,4.4,True,High,5
+PT-1714,ENC-30714,2025-01-12,2025-01-20,87,Male,Hypertension,Renal Monitoring,Northeast,8,16275.28,4.5,False,High,2
+PT-1715,ENC-30715,2024-06-29,2024-07-07,66,Female,COPD,Respiratory Therapy,West,8,5491.97,2.9,False,High,5
+PT-1716,ENC-30716,2025-02-09,2025-02-13,28,Female,Pneumonia,Respiratory Therapy,West,4,5278.36,3.1,False,Medium,3
+PT-1717,ENC-30717,2025-02-09,2025-02-16,56,Male,Hypertension,Cardiac Rehabilitation,South,7,14229.55,4.5,True,High,3
+PT-1718,ENC-30718,2024-02-13,2024-02-21,51,Female,Chronic Kidney Disease,Renal Monitoring,South,8,17147.04,3.3,False,Medium,1
+PT-1719,ENC-30719,2024-02-15,2024-02-24,40,Female,Hypertension,Cardiac Rehabilitation,Northeast,9,13764.86,4.1,True,High,2
+PT-1720,ENC-30720,2024-07-07,2024-07-11,88,Male,Congestive Heart Failure,Medication Management,West,4,10078.16,4.7,False,High,4
+PT-1721,ENC-30721,2024-03-01,2024-03-06,73,Female,Pneumonia,Respiratory Therapy,South,5,11120.69,3.1,False,Medium,1
+PT-1722,ENC-30722,2025-02-25,2025-03-03,74,Male,Pneumonia,Renal Monitoring,South,6,15417.50,2.9,True,High,5
+PT-1723,ENC-30723,2024-11-12,2024-11-21,86,Female,Type 2 Diabetes,Diabetes Coaching,Midwest,9,11591.03,2.8,False,Medium,1
+PT-1724,ENC-30724,2024-12-20,2024-12-28,71,Female,Hypertension,Renal Monitoring,Northeast,8,15131.02,3.3,False,Medium,1
+PT-1725,ENC-30725,2024-01-27,2024-02-03,87,Female,Chronic Kidney Disease,Respiratory Therapy,Northeast,7,17654.78,4.8,False,Medium,1
+PT-1726,ENC-30726,2024-05-09,2024-05-19,67,Female,Type 2 Diabetes,Renal Monitoring,South,10,7398.44,4.7,False,High,3
+PT-1727,ENC-30727,2024-05-13,2024-05-17,60,Female,Type 2 Diabetes,Renal Monitoring,Midwest,4,8475.52,3.9,True,High,3
+PT-1728,ENC-30728,2024-02-29,2024-03-07,30,Male,Chronic Kidney Disease,Respiratory Therapy,Midwest,7,17476.82,3.4,False,Medium,1
+PT-1729,ENC-30729,2024-09-21,2024-09-28,55,Male,Type 2 Diabetes,Renal Monitoring,Northeast,7,6937.20,4.6,False,Medium,1
+PT-1730,ENC-30730,2024-04-06,2024-04-10,31,Female,Pneumonia,Medication Management,West,4,6384.35,3.8,False,Low,1
+PT-1731,ENC-30731,2024-01-21,2024-01-30,50,Female,COPD,Renal Monitoring,Northeast,9,6889.88,4.3,False,High,5
+PT-1732,ENC-30732,2024-06-27,2024-06-30,41,Female,Pneumonia,Cardiac Rehabilitation,Northeast,3,15106.98,4.0,False,Medium,2
+PT-1733,ENC-30733,2024-09-26,2024-10-07,39,Female,Congestive Heart Failure,Cardiac Rehabilitation,Midwest,11,15045.96,4.7,False,High,3
+PT-1734,ENC-30734,2024-12-14,2024-12-17,53,Male,COPD,Medication Management,West,3,6011.35,3.0,False,Medium,2
+PT-1735,ENC-30735,2024-11-17,2024-11-23,66,Male,Congestive Heart Failure,Respiratory Therapy,South,6,13563.95,4.8,False,High,5
+PT-1736,ENC-30736,2024-04-18,2024-04-20,79,Male,Type 2 Diabetes,Respiratory Therapy,Northeast,2,13795.68,3.9,False,High,5
+PT-1737,ENC-30737,2024-07-23,2024-07-29,39,Male,Chronic Kidney Disease,Medication Management,Midwest,6,7471.83,3.6,True,Medium,1
+PT-1738,ENC-30738,2024-11-27,2024-12-01,35,Female,Chronic Kidney Disease,Renal Monitoring,Midwest,4,16695.12,4.7,False,Medium,2
+PT-1739,ENC-30739,2024-12-06,2024-12-09,81,Male,COPD,Cardiac Rehabilitation,Northeast,3,15961.62,3.8,False,Medium,2
+PT-1740,ENC-30740,2025-01-22,2025-01-30,79,Male,COPD,Cardiac Rehabilitation,West,8,10913.83,2.9,False,High,2
+PT-1741,ENC-30741,2024-12-12,2024-12-17,69,Female,Hypertension,Cardiac Rehabilitation,Midwest,5,11570.99,4.2,False,High,5
+PT-1742,ENC-30742,2024-08-27,2024-09-04,33,Female,Type 2 Diabetes,Cardiac Rehabilitation,West,8,14426.67,3.4,False,High,3
+PT-1743,ENC-30743,2024-05-31,2024-06-11,31,Male,Congestive Heart Failure,Medication Management,Midwest,11,12784.86,3.7,False,High,4
+PT-1744,ENC-30744,2024-06-30,2024-07-06,65,Female,COPD,Medication Management,West,6,13637.47,3.2,True,Low,0
+PT-1745,ENC-30745,2024-01-24,2024-01-27,54,Male,Type 2 Diabetes,Respiratory Therapy,Midwest,3,10107.97,4.2,False,High,5
+PT-1746,ENC-30746,2025-02-18,2025-02-22,41,Female,Congestive Heart Failure,Diabetes Coaching,Northeast,4,13318.36,3.7,False,Low,1
+PT-1747,ENC-30747,2024-07-21,2024-07-24,28,Male,Hypertension,Renal Monitoring,Midwest,3,9429.25,4.2,False,Low,1
+PT-1748,ENC-30748,2024-11-12,2024-11-23,51,Female,Hypertension,Renal Monitoring,Northeast,11,7031.84,3.1,False,High,5
+PT-1749,ENC-30749,2025-02-21,2025-02-23,72,Female,Congestive Heart Failure,Cardiac Rehabilitation,Northeast,2,5654.10,3.3,False,Low,1
+PT-1750,ENC-30750,2024-06-03,2024-06-12,37,Male,Chronic Kidney Disease,Medication Management,West,9,17632.85,4.4,True,High,3

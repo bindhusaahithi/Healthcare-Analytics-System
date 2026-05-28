@@ -1,0 +1,204 @@
+{% extends "base.html" %}
+
+{% block content %}
+<main class="page-shell">
+  <section class="topbar">
+    <div class="brand-lockup">
+      <p class="eyebrow">Healthcare Analytics System</p>
+      <span>Portfolio project with Flask, Azure-ready data flows, and Power BI export</span>
+    </div>
+    <div class="topbar-badges">
+      <span>Flask</span>
+      <span>Plotly</span>
+      <span>Azure SQL Ready</span>
+      <span>Power BI</span>
+    </div>
+  </section>
+
+  <section class="hero">
+    <div>
+      <p class="eyebrow">Azure + Flask + Power BI</p>
+      <h1>Healthcare Analytics Command Center</h1>
+      <p class="hero-copy">
+        A portfolio-ready analytics system for patient readmission monitoring, treatment trend analysis,
+        and Azure-ready healthcare data pipelines.
+      </p>
+      <div class="hero-actions">
+        <div class="signal-card">
+          <strong>Use case</strong>
+          <span>Operational readmission tracking and resource planning for multi-region care delivery.</span>
+        </div>
+        <div class="signal-card">
+          <strong>Architecture</strong>
+          <span>Raw data, ETL, app analytics, and BI export separated into clear layers.</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-card">
+      <span>Production-style features</span>
+      <ul>
+        <li>Azure SQL-ready configuration</li>
+        <li>ADF-compatible ETL workflow</li>
+        <li>Power BI export dataset</li>
+        <li>Interactive KPI dashboard</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="kpi-grid">
+    <article class="kpi-card">
+      <span>Total Encounters</span>
+      <strong>{{ payload.kpis.total_encounters }}</strong>
+    </article>
+    <article class="kpi-card">
+      <span>Readmission Rate</span>
+      <strong>{{ payload.kpis.readmission_rate }}%</strong>
+    </article>
+    <article class="kpi-card">
+      <span>Avg. Length of Stay</span>
+      <strong>{{ payload.kpis.avg_length_of_stay }} days</strong>
+    </article>
+    <article class="kpi-card">
+      <span>Avg. Treatment Cost</span>
+      <strong>${{ "{:,.0f}".format(payload.kpis.avg_treatment_cost) }}</strong>
+    </article>
+    <article class="kpi-card">
+      <span>Avg. Satisfaction</span>
+      <strong>{{ payload.kpis.avg_satisfaction_score }}/5</strong>
+    </article>
+    <article class="kpi-card">
+      <span>High-Risk Share</span>
+      <strong>{{ payload.kpis.high_risk_share }}%</strong>
+    </article>
+  </section>
+
+  <section class="info-grid">
+    <article class="panel">
+      <div class="panel-header stacked">
+        <h2>Data Pipeline</h2>
+        <p>How the project flows from ingestion to analytics output.</p>
+      </div>
+      <div class="flow-steps">
+        <div class="flow-step">
+          <strong>01</strong>
+          <span>Generate or ingest admission records into the raw dataset layer.</span>
+        </div>
+        <div class="flow-step">
+          <strong>02</strong>
+          <span>Curate records into analytics-ready CSV outputs for downstream consumers.</span>
+        </div>
+        <div class="flow-step">
+          <strong>03</strong>
+          <span>Load the curated data into the application database and compute KPIs.</span>
+        </div>
+        <div class="flow-step">
+          <strong>04</strong>
+          <span>Publish dashboard insights and export a Power BI-ready dataset.</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="panel">
+      <div class="panel-header stacked">
+        <h2>Project Layers</h2>
+        <p>A clean repo layout makes the project easier to review on GitHub.</p>
+      </div>
+      <div class="repo-grid">
+        <div class="repo-chip"><strong>App</strong><span>`healthcare_app/`</span></div>
+        <div class="repo-chip"><strong>Scripts</strong><span>`scripts/`</span></div>
+        <div class="repo-chip"><strong>Data</strong><span>`data/raw` + `data/processed`</span></div>
+        <div class="repo-chip"><strong>Cloud</strong><span>`azure/` assets</span></div>
+        <div class="repo-chip"><strong>BI</strong><span>`power_bi/` exports</span></div>
+        <div class="repo-chip"><strong>Config</strong><span>Env-driven deployment setup</span></div>
+      </div>
+    </article>
+  </section>
+
+  <section class="chart-grid">
+    <div class="panel wide">
+      <div class="panel-header">
+        <h2>Readmission Monitoring</h2>
+        <p>Monthly performance trend for 30-day readmissions.</p>
+      </div>
+      <div id="readmission-trend" class="chart"></div>
+    </div>
+    <div class="panel">
+      <div class="panel-header">
+        <h2>Risk Segments</h2>
+        <p>Population split by predicted risk band.</p>
+      </div>
+      <div id="risk-distribution" class="chart"></div>
+    </div>
+    <div class="panel wide">
+      <div class="panel-header">
+        <h2>Treatment Trends</h2>
+        <p>Encounter volume by treatment type across time.</p>
+      </div>
+      <div id="treatment-trend" class="chart"></div>
+    </div>
+    <div class="panel">
+      <div class="panel-header">
+        <h2>Top Diagnoses</h2>
+        <p>Most common diagnosis categories in the current dataset.</p>
+      </div>
+      <div id="diagnosis-mix" class="chart"></div>
+    </div>
+    <div class="panel wide">
+      <div class="panel-header">
+        <h2>Regional Cost vs Readmission</h2>
+        <p>Helps surface operational tradeoffs by geography.</p>
+      </div>
+      <div id="region-vs-cost" class="chart"></div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <div class="panel-header">
+      <h2>Regional Performance</h2>
+      <p>Useful for operational reviews and Power BI drill-down pages.</p>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Region</th>
+            <th>Encounters</th>
+            <th>Readmission Rate</th>
+            <th>Average Cost</th>
+            <th>Average Satisfaction</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for row in payload.table_rows %}
+          <tr>
+            <td>{{ row.hospital_region }}</td>
+            <td>{{ row.encounters }}</td>
+            <td>{{ row.readmission_rate }}%</td>
+            <td>${{ "{:,.0f}".format(row.avg_cost) }}</td>
+            <td>{{ "{:.2f}".format(row.avg_satisfaction) }}</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <footer class="page-footer">
+    <p>Built as a portfolio-ready healthcare operations analytics project with a local demo path and cloud deployment story.</p>
+  </footer>
+</main>
+
+<script>
+  const charts = {{ payload.charts | tojson }};
+  for (const [elementId, chartJson] of Object.entries({
+    "readmission-trend": charts.readmission_trend,
+    "treatment-trend": charts.treatment_trend,
+    "diagnosis-mix": charts.diagnosis_mix,
+    "risk-distribution": charts.risk_distribution,
+    "region-vs-cost": charts.region_vs_cost
+  })) {
+    const chart = JSON.parse(chartJson);
+    Plotly.newPlot(elementId, chart.data, chart.layout, {responsive: true, displayModeBar: false});
+  }
+</script>
+{% endblock %}

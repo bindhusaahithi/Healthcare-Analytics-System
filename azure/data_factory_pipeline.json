@@ -1,0 +1,37 @@
+{
+  "name": "pl_patient_data_ingestion",
+  "properties": {
+    "description": "Sample Azure Data Factory pipeline for patient admission ingestion.",
+    "activities": [
+      {
+        "name": "CopyPatientAdmissionsFromBlobToStaging",
+        "type": "Copy",
+        "inputs": [
+          {
+            "referenceName": "ds_blob_patient_admissions",
+            "type": "DatasetReference"
+          }
+        ],
+        "outputs": [
+          {
+            "referenceName": "ds_sql_patient_staging",
+            "type": "DatasetReference"
+          }
+        ]
+      },
+      {
+        "name": "TransformCuratedPatientDataset",
+        "type": "DataFlow",
+        "dependsOn": [
+          {
+            "activity": "CopyPatientAdmissionsFromBlobToStaging",
+            "dependencyConditions": ["Succeeded"]
+          }
+        ]
+      }
+    ],
+    "annotations": [
+      "Portfolio-ready sample ADF pipeline definition"
+    ]
+  }
+}
