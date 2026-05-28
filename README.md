@@ -4,9 +4,7 @@ A resume-ready healthcare analytics platform built with **Flask**, **Streamlit**
 
 ## Live Demo
 
-- Streamlit app: `https://your-app-name.streamlit.app`
-
-Replace `your-app-name` with your actual Streamlit Community Cloud app URL after deployment.
+- Streamlit app: [https://healthcare-analytics-system-bindhu.streamlit.app](https://healthcare-analytics-system-bindhu.streamlit.app)
 
 It models a realistic healthcare operations workflow:
 
